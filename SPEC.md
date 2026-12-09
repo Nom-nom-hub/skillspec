@@ -125,4 +125,9 @@ measured, and a skill's pass rate is always reported per model.
 - v0.1: format + validator + scorer + 3 reference skills (reviewer,
   tester, implementer) drawn from Pact's production learnings.
 - v0.2: Pact executes SkillSpec skills natively (Task 19).
-- v0.3: public registry with scoreboard-backed discovery.
+- v0.3: **the registry is GitHub.** Skills live in their own GitHub
+  repos (topic: `skillspec-skill`); a registry repo indexes them with
+  their scoreboards. Install = clone or release tarball; trust =
+  committed scoreboard history anyone can audit in git log. No central
+  server to run, no registry to attack — GitHub is the distribution
+  layer, the scoreboard is the quality layer.
