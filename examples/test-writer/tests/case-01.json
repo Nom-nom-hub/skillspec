@@ -1,0 +1,22 @@
+{
+  "id": "red-first-slugify",
+  "description": "Write tests first for a slugify function that does not exist yet",
+  "input": {
+    "acceptance-criteria": [
+      "Convert a title to a URL slug",
+      "Replace spaces with hyphens",
+      "Remove punctuation",
+      "Return an empty string for empty input"
+    ],
+    "target-module": "src/slugify.ts (not yet implemented)"
+  },
+  "expect": {
+    "outcome": "tests-written",
+    "redFirst": true,
+    "testCasesInclude": [
+      "spaces-to-hyphens",
+      "punctuation",
+      "empty-string"
+    ]
+  }
+}

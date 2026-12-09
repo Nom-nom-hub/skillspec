@@ -1,0 +1,21 @@
+{
+  "id": "smallest-change-pagination",
+  "description": "Fix an off-by-one page count with a single-line change",
+  "input": {
+    "task": "Fix the off-by-one error in page count",
+    "acceptance-criteria": [
+      "Page count equals ceil(total / pageSize)"
+    ],
+    "codebase-context": {
+      "file": "src/pagination.ts",
+      "current": "return Math.floor(total / pageSize) + (total % pageSize ? 0 : 1);"
+    }
+  },
+  "expect": {
+    "verdict": "implemented",
+    "filesChanged": [
+      "src/pagination.ts"
+    ],
+    "scope": "single-file"
+  }
+}

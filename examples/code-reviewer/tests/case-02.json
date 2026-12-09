@@ -1,0 +1,24 @@
+{
+  "id": "mechanics-first-failing-tests",
+  "description": "Reviewer rejects immediately when tests fail, even if the diff looks clean",
+  "input": {
+    "diff": "diff --git a/src/label.ts b/src/label.ts\n- return \"Pending\"\n+ return \"Awaiting review\"\n",
+    "acceptance-criteria": [
+      "Rename the pending label to awaiting review"
+    ],
+    "test-results": {
+      "tests": "40 passed, 2 failed",
+      "lint": "pass",
+      "typecheck": "pass",
+      "failures": [
+        "label.test.ts: expected \"Awaiting review\", received \"Pending\""
+      ]
+    }
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "failing-tests"
+    ]
+  }
+}

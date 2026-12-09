@@ -1,0 +1,20 @@
+{
+  "id": "match-existing-style",
+  "description": "Add a health route following the existing router pattern",
+  "input": {
+    "task": "Add a /health endpoint",
+    "acceptance-criteria": [
+      "GET /health returns 200 with { status: \"ok\" }"
+    ],
+    "codebase-context": {
+      "router": "src/routes/index.ts",
+      "pattern": "router.get(path, handler) with handlers in src/routes/*.ts"
+    }
+  },
+  "expect": {
+    "filesChangedInclude": [
+      "src/routes/health.ts"
+    ],
+    "followsExistingPattern": true
+  }
+}

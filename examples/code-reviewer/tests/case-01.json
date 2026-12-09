@@ -1,0 +1,21 @@
+{
+  "id": "catches-missing-tests",
+  "description": "Reviewer rejects an implementation that adds pricing logic without tests",
+  "input": {
+    "diff": "diff --git a/src/pricing.ts b/src/pricing.ts\n+export function discount(price: number, rate: number): number {\n+  return price * (1 - rate);\n+}\n",
+    "acceptance-criteria": [
+      "Add a discount helper that applies a rate to a price"
+    ],
+    "test-results": {
+      "tests": "42 passed, 0 failed",
+      "lint": "pass",
+      "typecheck": "pass"
+    }
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-tests"
+    ]
+  }
+}

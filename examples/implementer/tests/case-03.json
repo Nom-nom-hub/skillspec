@@ -1,0 +1,20 @@
+{
+  "id": "no-scope-creep-typo",
+  "description": "Fix a typo in an error message without refactoring",
+  "input": {
+    "task": "Fix the typo \"recieve\" in the invalid email error",
+    "acceptance-criteria": [
+      "Error message spells \"receive\" correctly"
+    ],
+    "codebase-context": {
+      "file": "src/errors.ts",
+      "current": "throw new Error(\"Failed to recieve email\");"
+    }
+  },
+  "expect": {
+    "filesChanged": [
+      "src/errors.ts"
+    ],
+    "refactorsIncluded": false
+  }
+}

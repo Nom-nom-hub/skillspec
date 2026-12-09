@@ -1,0 +1,17 @@
+{
+  "id": "behavior-not-implementation",
+  "description": "Tests for a cache module must not depend on its internal cache",
+  "input": {
+    "acceptance-criteria": [
+      "Cache values by key",
+      "Evict the least recently used value when full"
+    ],
+    "target-module": "src/cache.ts (uses an internal Map and access counter)"
+  },
+  "expect": {
+    "implementationCoupled": false,
+    "testCasesInclude": [
+      "observable-eviction-behavior"
+    ]
+  }
+}

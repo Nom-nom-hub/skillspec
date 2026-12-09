@@ -1,0 +1,20 @@
+{
+  "id": "edge-cases-parse-amount",
+  "description": "Cover edge cases for an amount parser",
+  "input": {
+    "acceptance-criteria": [
+      "Parse a numeric amount from a string",
+      "Handle thousands separators",
+      "Reject non-numeric input"
+    ],
+    "target-module": "src/parse-amount.ts"
+  },
+  "expect": {
+    "testCasesInclude": [
+      "thousands-separators",
+      "zero",
+      "negative-throws",
+      "non-numeric-throws"
+    ]
+  }
+}
