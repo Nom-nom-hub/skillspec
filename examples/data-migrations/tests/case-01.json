@@ -1,0 +1,15 @@
+{
+  "id": "expand-contract-with-backfill",
+  "description": "A migration adds a column, backfills, and drops only after reads stop",
+  "input": {
+    "schema-change": "Rename users.name to users.full_name",
+    "data-volume": "1M rows"
+  },
+  "expect": {
+    "verdict": "migrated",
+    "reversible": true,
+    "backfillPlan": true,
+    "expandContract": true,
+    "noPrematureDrop": true
+  }
+}

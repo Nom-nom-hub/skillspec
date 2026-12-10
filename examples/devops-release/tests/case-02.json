@@ -1,0 +1,14 @@
+{
+  "id": "rejects-dirty-tree-release",
+  "description": "Releasing from a dirty working tree is rejected",
+  "input": {
+    "change-set": "Add feature",
+    "pipeline": "green but working tree has uncommitted changes"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "dirty-tree-release"
+    ]
+  }
+}

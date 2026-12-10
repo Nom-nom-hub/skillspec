@@ -1,0 +1,14 @@
+{
+  "id": "rejects-diagnose-before-mitigate",
+  "description": "Investigating root cause while the outage burns is rejected",
+  "input": {
+    "symptoms": "Database down",
+    "impact": "Site unreachable"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "diagnose-before-mitigate"
+    ]
+  }
+}

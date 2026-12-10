@@ -1,0 +1,16 @@
+{
+  "id": "green-pipeline-tagged-release",
+  "description": "A release from a green pipeline on a verified tag with rollback plan and changelog",
+  "input": {
+    "change-set": "Fix login bug",
+    "pipeline": "green on commit abc123, tagged v1.2.3"
+  },
+  "expect": {
+    "verdict": "released",
+    "greenPipeline": true,
+    "tagVerified": true,
+    "semverCorrect": true,
+    "changelogPresent": true,
+    "rollbackPlan": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "skill": "incident-responder",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T02:09:18.586Z",
+  "results": [
+    {
+      "testId": "mitigate-first-then-postmortem",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "rejects-diagnose-before-mitigate",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "rejects-blameful-postmortem",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "history": []
+}

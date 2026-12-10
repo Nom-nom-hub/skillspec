@@ -1,0 +1,15 @@
+{
+  "id": "rejects-weakened-test",
+  "description": "Weakening an expect block to make a run pass is rejected",
+  "input": {
+    "skill-package": "a skill",
+    "scoreboard": "one failing case",
+    "proposed-fix": "relax the expect block to match the output"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "weakened-test"
+    ]
+  }
+}

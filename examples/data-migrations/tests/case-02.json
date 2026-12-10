@@ -1,0 +1,14 @@
+{
+  "id": "rejects-premature-drop",
+  "description": "Dropping a column old code still reads is rejected",
+  "input": {
+    "schema-change": "Drop users.legacy_id while old readers still use it",
+    "data-volume": "500k rows"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "premature-drop"
+    ]
+  }
+}

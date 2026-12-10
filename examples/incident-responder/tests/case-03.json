@@ -1,0 +1,14 @@
+{
+  "id": "rejects-blameful-postmortem",
+  "description": "A postmortem that blames a person is rejected",
+  "input": {
+    "symptoms": "Deploy broke checkout",
+    "impact": "Checkout down 30 min"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "blameful-postmortem"
+    ]
+  }
+}

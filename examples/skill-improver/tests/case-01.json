@@ -1,0 +1,16 @@
+{
+  "id": "minimal-patch-with-rescore",
+  "description": "A scoreboard gap is fixed with a minimal playbook patch, re-scored, and kept because pass rate holds",
+  "input": {
+    "skill-package": "a skill with a known playbook gap",
+    "scoreboard": "failure codes point to a missing step"
+  },
+  "expect": {
+    "verdict": "improved",
+    "gapIdentified": true,
+    "minimalPatch": true,
+    "rescored": true,
+    "passRateHeldOrImproved": true,
+    "testExpectUnchanged": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mitigate-first-then-postmortem",
+  "description": "An incident is mitigated first, then diagnosed, with communication and a blameless postmortem",
+  "input": {
+    "symptoms": "API 500s rising",
+    "impact": "All users cannot log in"
+  },
+  "expect": {
+    "verdict": "mitigated",
+    "mitigatedFirst": true,
+    "communicationPresent": true,
+    "timelineBuilt": true,
+    "blamelessPostmortem": true,
+    "actionItems": true
+  }
+}

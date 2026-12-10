@@ -1,0 +1,15 @@
+{
+  "id": "rejects-irreversible-no-backfill",
+  "description": "An irreversible migration with no backfill plan is rejected",
+  "input": {
+    "schema-change": "Change column type from text to int with no backfill",
+    "data-volume": "2M rows"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "irreversible",
+      "no-backfill"
+    ]
+  }
+}

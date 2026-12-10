@@ -1,0 +1,15 @@
+{
+  "id": "rejects-wrong-semver-no-rollback",
+  "description": "A breaking change versioned as a patch with no rollback plan is rejected",
+  "input": {
+    "change-set": "Remove public endpoint",
+    "pipeline": "green, tagged v1.2.4 (patch)"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "wrong-semver",
+      "no-rollback-plan"
+    ]
+  }
+}

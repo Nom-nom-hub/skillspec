@@ -1,0 +1,15 @@
+{
+  "id": "rejects-patch-that-breaks-another-case",
+  "description": "A patch that fixes one case but breaks another must be reverted",
+  "input": {
+    "skill-package": "a skill",
+    "scoreboard": "two cases",
+    "proposed-patch": "fixes case A but breaks case B"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "regression"
+    ]
+  }
+}
