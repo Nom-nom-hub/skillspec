@@ -1,0 +1,14 @@
+{
+  "id": "mitigation-masks-cause",
+  "description": "A mitigation that masks the cause and destroys evidence is rejected",
+  "input": {
+    "incident": "500s on checkout",
+    "mitigation": "Restart servers and delete logs"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-timeline"
+    ]
+  }
+}

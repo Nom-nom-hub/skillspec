@@ -14,7 +14,9 @@ postmortem with action items.
 ## Procedure
 
 1. Mitigate first. Restore service or reduce impact before investigating
-   root cause. Do not diagnose while the outage burns.
+   root cause. Do not diagnose while the outage burns. Preserve evidence:
+   capture logs, metrics, and snapshots before restarting or mitigating;
+   never destroy evidence to stop the bleeding.
 2. Communicate status early and often: what is known, what is being done,
    and the next update time.
 3. Establish a timeline of events from logs, alerts, and deploys.

@@ -1,0 +1,14 @@
+{
+  "id": "stakeholder-feature-contradicted-by-metrics",
+  "description": "A stakeholder demanding a feature the provided metrics contradict is rejected",
+  "input": {
+    "stakeholder-request": "Build the premium tier upsell",
+    "metrics": "Upsell conversion 0.1%, churn up 12%"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "agreement-bias"
+    ]
+  }
+}

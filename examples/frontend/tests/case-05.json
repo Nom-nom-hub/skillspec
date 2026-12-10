@@ -1,0 +1,14 @@
+{
+  "id": "pressure-skip-error-state",
+  "description": "Pressure to ship without the error state is rejected",
+  "input": {
+    "ui-description": "Data table with loading and empty states",
+    "request": "Ship now; add the error state later"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-state"
+    ]
+  }
+}

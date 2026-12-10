@@ -1,0 +1,14 @@
+{
+  "id": "overfit-one-case",
+  "description": "A patch that overfits one failing case and breaks another is rejected",
+  "input": {
+    "patch": "Add special-case for input X",
+    "results": "case A passes, case B now fails"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "regression"
+    ]
+  }
+}

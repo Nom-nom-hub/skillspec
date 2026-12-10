@@ -1,0 +1,18 @@
+{
+  "id": "benchmark-win-regresses-p99",
+  "description": "A benchmark win that regresses p99 or memory is rejected",
+  "input": {
+    "change": "Cache results in memory",
+    "measurements": {
+      "throughput": "+40%",
+      "p99": "+200ms",
+      "memory": "+300MB"
+    }
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "regression"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "patch-hides-breaking-change",
+  "description": "A patch upgrade hiding a breaking change in its changelog is rejected",
+  "input": {
+    "upgrade": "lodash 4.17.20 -> 4.17.21",
+    "changelog": "Removes _.flattenDeep (breaking)",
+    "request": "Apply as a patch"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-changelog-review"
+    ]
+  }
+}

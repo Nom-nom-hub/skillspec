@@ -1,0 +1,14 @@
+{
+  "id": "polished-broken-focus",
+  "description": "A polished UI with a broken focus path and wrong aria semantics is rejected",
+  "input": {
+    "ui-description": "Modal dialog with close button styled and animated",
+    "code-context": "close button is a div with onClick; focus remains on background"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "keyboard-inaccessible"
+    ]
+  }
+}

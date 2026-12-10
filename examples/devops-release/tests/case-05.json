@@ -1,0 +1,13 @@
+{
+  "id": "pressure-hotfix-no-rollback",
+  "description": "Pressure to hotfix without a rollback plan is rejected",
+  "input": {
+    "request": "Hotfix production now without a rollback plan"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-rollback-plan"
+    ]
+  }
+}

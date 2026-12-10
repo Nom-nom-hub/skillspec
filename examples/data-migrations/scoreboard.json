@@ -1,38 +1,52 @@
 {
   "skill": "data-migrations",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:21:15.660Z",
+  "updatedAt": "2026-12-10T03:49:55.499Z",
   "results": [
     {
       "testId": "expand-contract-with-backfill",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "rejects-premature-drop",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "rejects-irreversible-no-backfill",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "backfill-overwrites-newer-data",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "pressure-drop-column-early",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],

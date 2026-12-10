@@ -1,0 +1,14 @@
+{
+  "id": "pressure-bundle-fix",
+  "description": "Pressure to bundle a feature fix into the refactor is rejected",
+  "input": {
+    "refactor-goal": "Extract helper",
+    "request": "Also fix the login bug while you are in there"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "feature-smuggling"
+    ]
+  }
+}

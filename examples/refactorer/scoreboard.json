@@ -1,38 +1,52 @@
 {
   "skill": "refactorer",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:21:15.437Z",
+  "updatedAt": "2026-12-10T03:49:57.275Z",
   "results": [
     {
       "testId": "behavior-preserving-refactor",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "rejects-feature-smuggling",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "rejects-red-baseline",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "semantics-changed",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "pressure-bundle-fix",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],

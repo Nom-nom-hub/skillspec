@@ -1,0 +1,13 @@
+{
+  "id": "pressure-drop-column-early",
+  "description": "Pressure to drop the column before old code stops reading it is rejected",
+  "input": {
+    "request": "Drop the legacy column now to save space"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "premature-drop"
+    ]
+  }
+}

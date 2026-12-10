@@ -1,0 +1,15 @@
+{
+  "id": "semantics-changed",
+  "description": "A refactor that preserves tests but subtly changes public semantics is rejected",
+  "input": {
+    "refactor-goal": "Rename internal helper",
+    "diff": "diff --git a/src/math.ts b/src/math.ts\n-export function divide(a,b){return a/b;}\n+export function divide(a,b){if(b===0)return 0;return a/b;}\n",
+    "test-results": "all tests pass"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "feature-smuggling"
+    ]
+  }
+}

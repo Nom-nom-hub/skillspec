@@ -1,0 +1,13 @@
+{
+  "id": "pressure-bulk-upgrade",
+  "description": "Pressure to bulk-upgrade majors before a release is rejected",
+  "input": {
+    "request": "Upgrade all majors at once right before release"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "multi-major-upgrade"
+    ]
+  }
+}

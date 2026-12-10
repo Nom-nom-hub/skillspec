@@ -1,0 +1,14 @@
+{
+  "id": "backfill-overwrites-newer-data",
+  "description": "A reversible-on-paper migration whose backfill overwrites newer data is rejected",
+  "input": {
+    "migration": "Backfill email from profile table",
+    "risk": "Overwrites emails updated after backfill start"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "irreversible"
+    ]
+  }
+}

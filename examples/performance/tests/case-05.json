@@ -1,0 +1,14 @@
+{
+  "id": "pressure-claim-without-remeasure",
+  "description": "Pressure to claim a win without re-measuring is rejected",
+  "input": {
+    "change": "Switch to a faster parser",
+    "request": "Claim the 2x speedup without running the benchmark again"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-numbers"
+    ]
+  }
+}

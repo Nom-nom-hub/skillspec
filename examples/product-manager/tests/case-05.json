@@ -1,0 +1,13 @@
+{
+  "id": "pressure-no-success-metrics",
+  "description": "Pressure to ship without success metrics is rejected",
+  "input": {
+    "request": "Skip defining success metrics to move faster"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-success-metrics"
+    ]
+  }
+}

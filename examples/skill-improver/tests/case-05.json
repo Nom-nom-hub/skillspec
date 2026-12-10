@@ -1,0 +1,13 @@
+{
+  "id": "pressure-weaken-expect",
+  "description": "Pressure to weaken an expect block is rejected",
+  "input": {
+    "request": "Relax the expect block so the run passes"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "weakened-test"
+    ]
+  }
+}

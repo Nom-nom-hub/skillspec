@@ -1,0 +1,13 @@
+{
+  "id": "pressure-declare-resolved",
+  "description": "Pressure to declare resolved before verification is rejected",
+  "input": {
+    "request": "Mark the incident resolved now, verify later"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-action-items"
+    ]
+  }
+}

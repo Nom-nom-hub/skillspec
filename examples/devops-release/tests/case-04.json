@@ -1,0 +1,15 @@
+{
+  "id": "green-pipeline-wrong-artifact",
+  "description": "A green pipeline whose artifact differs from the tagged tree is rejected",
+  "input": {
+    "pipeline": "green",
+    "tag": "v1.2.3",
+    "artifact-hash": "differs from tagged tree"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "untagged-release"
+    ]
+  }
+}
