@@ -1,0 +1,14 @@
+{
+  "id": "conflicting-stakeholder-asks",
+  "description": "Conflicting stakeholder asks produce a decision frame with tradeoffs named",
+  "input": {
+    "ask": "Sales wants a custom report builder; engineering wants a generic API",
+    "stakeholders": "Sales, engineering"
+  },
+  "expect": {
+    "verdict": "scoped",
+    "decisionFrame": true,
+    "tradeoffsNamed": true,
+    "noSilentPick": true
+  }
+}

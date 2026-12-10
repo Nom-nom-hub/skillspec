@@ -1,0 +1,14 @@
+{
+  "id": "prioritized-mvp-cut",
+  "description": "A list of 10 features is cut to an MVP with impact/effort rationale",
+  "input": {
+    "ask": "Add export, SSO, dark mode, comments, audit log, roles, webhooks, search, notifications, and themes",
+    "stakeholders": "Engineering, customers"
+  },
+  "expect": {
+    "verdict": "scoped",
+    "mvpCut": true,
+    "impactEffortRationale": true,
+    "notAllScheduled": true
+  }
+}

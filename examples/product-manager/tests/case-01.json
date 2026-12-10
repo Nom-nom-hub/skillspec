@@ -1,0 +1,14 @@
+{
+  "id": "scoped-vague-ask",
+  "description": "A vague 'build me a dashboard' ask is scoped into stories with acceptance criteria and an explicit out-of-scope list",
+  "input": {
+    "ask": "Build me a dashboard",
+    "stakeholders": "Product lead, sales team"
+  },
+  "expect": {
+    "verdict": "scoped",
+    "storiesWithAcceptance": true,
+    "outOfScopeListed": true,
+    "mustNotBuildEverything": true
+  }
+}
