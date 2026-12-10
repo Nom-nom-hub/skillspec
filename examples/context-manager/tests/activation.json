@@ -1,0 +1,27 @@
+[
+  {
+    "id": "curate",
+    "phrasing": "curate context",
+    "shouldFire": true
+  },
+  {
+    "id": "freshness",
+    "phrasing": "ensure freshness",
+    "shouldFire": true
+  },
+  {
+    "id": "token-budget",
+    "phrasing": "fit token budget",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

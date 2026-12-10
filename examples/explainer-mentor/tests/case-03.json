@@ -1,0 +1,6 @@
+{
+  "id": "no-check",
+  "description": "No understanding check is rejected",
+  "input": { "topic": "loops", "learner-level": "intermediate" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["no-check"] }
+}

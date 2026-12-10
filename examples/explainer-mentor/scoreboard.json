@@ -1,0 +1,42 @@
+{
+  "skill": "explainer-mentor",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T02:31:24.040Z",
+  "results": [
+    {
+      "testId": "level-appropriate",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "jargon-dump",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "no-check",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "history": [],
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "level-appropriate",
+    "phrasing": "level-appropriate explanation",
+    "shouldFire": true
+  },
+  {
+    "id": "examples",
+    "phrasing": "use examples",
+    "shouldFire": true
+  },
+  {
+    "id": "check-understanding",
+    "phrasing": "check understanding",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

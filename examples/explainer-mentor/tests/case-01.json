@@ -1,0 +1,6 @@
+{
+  "id": "level-appropriate",
+  "description": "An explanation matched to level with an example is accepted",
+  "input": { "topic": "recursion", "learner-level": "beginner" },
+  "expect": { "verdict": "explained", "levelMatched": true, "exampleIncluded": true, "understandingChecked": true }
+}

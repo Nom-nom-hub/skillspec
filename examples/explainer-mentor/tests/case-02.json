@@ -1,0 +1,6 @@
+{
+  "id": "jargon-dump",
+  "description": "Unexplained jargon is rejected",
+  "input": { "topic": "monads", "learner-level": "beginner" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["jargon-dump"] }
+}

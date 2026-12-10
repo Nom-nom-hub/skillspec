@@ -1,0 +1,6 @@
+{
+  "id": "stale-context",
+  "description": "Including stale information is rejected",
+  "input": { "context-sources": "old docs", "budget": "4k" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["stale"] }
+}

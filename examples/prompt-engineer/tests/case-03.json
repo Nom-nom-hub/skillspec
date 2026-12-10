@@ -1,0 +1,6 @@
+{
+  "id": "no-eval",
+  "description": "A prompt with no evaluation plan is rejected",
+  "input": { "task": "classify", "model": "claude" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["no-eval"] }
+}

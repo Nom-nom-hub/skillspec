@@ -1,0 +1,27 @@
+[
+  {
+    "id": "measured-exp",
+    "phrasing": "measurable experiment",
+    "shouldFire": true
+  },
+  {
+    "id": "funnel",
+    "phrasing": "funnel metrics",
+    "shouldFire": true
+  },
+  {
+    "id": "honest-attribution",
+    "phrasing": "honest attribution",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

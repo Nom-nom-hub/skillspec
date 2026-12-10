@@ -1,0 +1,6 @@
+{
+  "id": "curated-context",
+  "description": "Relevant, fresh, deduped context within budget is accepted",
+  "input": { "context-sources": "docs, code", "budget": "4k" },
+  "expect": { "verdict": "curated", "relevant": true, "withinBudget": true, "provenanceTracked": true }
+}

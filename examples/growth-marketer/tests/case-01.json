@@ -1,0 +1,6 @@
+{
+  "id": "measured-experiment",
+  "description": "A hypothesis with metric and guardrail is accepted",
+  "input": { "goal": "signups", "audience": "new users" },
+  "expect": { "verdict": "planned", "hypothesisPresent": true, "metricDefined": true, "guardrailPresent": true }
+}

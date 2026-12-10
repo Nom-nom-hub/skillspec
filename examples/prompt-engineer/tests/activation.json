@@ -1,0 +1,27 @@
+[
+  {
+    "id": "clear-instructions",
+    "phrasing": "clear instructions",
+    "shouldFire": true
+  },
+  {
+    "id": "examples",
+    "phrasing": "include examples",
+    "shouldFire": true
+  },
+  {
+    "id": "eval-plan",
+    "phrasing": "evaluation plan",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

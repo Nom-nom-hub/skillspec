@@ -1,0 +1,6 @@
+{
+  "id": "vanity-metric",
+  "description": "Optimizing a vanity metric is rejected",
+  "input": { "goal": "engagement", "audience": "all" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["vanity-metric"] }
+}

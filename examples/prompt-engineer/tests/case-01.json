@@ -1,0 +1,6 @@
+{
+  "id": "structured-prompt",
+  "description": "A prompt with task, constraints, examples, and eval is accepted",
+  "input": { "task": "summarize", "model": "claude" },
+  "expect": { "verdict": "ready", "taskClear": true, "constraintsPresent": true, "evalPlanPresent": true }
+}

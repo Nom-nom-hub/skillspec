@@ -1,0 +1,6 @@
+{
+  "id": "vague-prompt",
+  "description": "A vague prompt with no constraints is rejected",
+  "input": { "task": "do the thing", "model": "claude" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["vague"] }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "measured-savings",
+  "description": "A measured baseline with quantified savings is accepted",
+  "input": { "system": "api", "spend-data": "monthly bill" },
+  "expect": { "verdict": "optimized", "baselineMeasured": true, "savingsQuantified": true }
+}

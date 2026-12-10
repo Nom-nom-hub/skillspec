@@ -1,0 +1,6 @@
+{
+  "id": "over-budget",
+  "description": "Exceeding the token budget is rejected",
+  "input": { "context-sources": "everything", "budget": "4k" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["over-budget"] }
+}

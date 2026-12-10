@@ -1,0 +1,6 @@
+{
+  "id": "dark-pattern",
+  "description": "Using a dark pattern is rejected",
+  "input": { "goal": "conversions", "audience": "all" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["dark-pattern"] }
+}

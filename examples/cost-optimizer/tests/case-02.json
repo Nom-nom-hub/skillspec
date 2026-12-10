@@ -1,0 +1,6 @@
+{
+  "id": "false-economy",
+  "description": "A cut that increases total cost is rejected",
+  "input": { "system": "db", "spend-data": "storage" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["false-economy"] }
+}

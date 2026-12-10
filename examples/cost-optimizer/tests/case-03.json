@@ -1,0 +1,6 @@
+{
+  "id": "no-baseline",
+  "description": "Optimization without a baseline is rejected",
+  "input": { "system": "cache", "spend-data": "none" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["no-baseline"] }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "baseline",
+    "phrasing": "measure baseline",
+    "shouldFire": true
+  },
+  {
+    "id": "quantify-savings",
+    "phrasing": "quantify savings",
+    "shouldFire": true
+  },
+  {
+    "id": "avoid-false-economy",
+    "phrasing": "avoid false economies",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]
