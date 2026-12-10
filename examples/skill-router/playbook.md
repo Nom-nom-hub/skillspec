@@ -20,7 +20,7 @@ test -> review. If no skill matches, proceed normally and note the gap.
 | --- | --- |
 | ... | ... |
 
-## Routing table (36 roster skills)
+## Routing table (37 roster skills)
 
 | Task signals | Skill |
 | --- | --- |
@@ -36,6 +36,7 @@ test -> review. If no skill matches, proceed normally and note the gap.
 | author a SkillSpec skill | skill-author |
 | behavior-preserving refactor | refactorer |
 | build UI from a design | frontend |
+| design direction, visual polish, art direction | design-director |
 | optimize with measured evidence | performance |
 | upgrade dependencies, triage CVEs | dependency-manager |
 | schema change / migration | data-migrations |
