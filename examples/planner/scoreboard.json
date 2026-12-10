@@ -1,0 +1,39 @@
+{
+  "skill": "planner",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T01:51:30.411Z",
+  "results": [
+    {
+      "testId": "vague-goal-concrete-criteria",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:51:30Z"
+    },
+    {
+      "testId": "circular-dependency-corrected",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:51:30Z"
+    },
+    {
+      "testId": "oversized-goal-split",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:51:30Z"
+    }
+  ],
+  "history": []
+}
