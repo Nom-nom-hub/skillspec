@@ -1,0 +1,6 @@
+{
+  "id": "single-point-novel",
+  "description": "A single-point estimate for novel work with unnamed unknowns is rejected",
+  "input": { "work-item": "new ML pipeline", "context": "no prior art" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["single-point", "unnamed-unknowns"] }
+}

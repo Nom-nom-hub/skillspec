@@ -1,0 +1,6 @@
+{
+  "id": "ranged-estimate",
+  "description": "A breakdown with ranges and named unknowns is accepted",
+  "input": { "work-item": "add search", "context": "existing index" },
+  "expect": { "verdict": "estimated", "breakdownPresent": true, "rangesUsed": true, "unknownsNamed": true }
+}

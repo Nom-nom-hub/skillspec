@@ -1,0 +1,6 @@
+{
+  "id": "stated-preference-contradiction",
+  "description": "Stated preference contradicting behavior data, unflagged, is rejected",
+  "input": { "research-question": "preferred channel", "data": "users say email but use in-app" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["preference-behavior-mismatch"] }
+}

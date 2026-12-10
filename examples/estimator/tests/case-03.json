@@ -1,0 +1,6 @@
+{
+  "id": "no-breakdown",
+  "description": "An estimate with no breakdown is rejected",
+  "input": { "work-item": "migrate DB", "context": "large" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["no-breakdown"] }
+}

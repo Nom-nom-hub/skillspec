@@ -1,0 +1,27 @@
+[
+  {
+    "id": "define-metric",
+    "phrasing": "define the metric first",
+    "shouldFire": true
+  },
+  {
+    "id": "denominator",
+    "phrasing": "show the denominator",
+    "shouldFire": true
+  },
+  {
+    "id": "cohort-check",
+    "phrasing": "check cohort traps",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write tests",
+    "shouldFire": false
+  }
+]

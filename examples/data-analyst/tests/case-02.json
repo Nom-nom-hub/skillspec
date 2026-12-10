@@ -1,0 +1,6 @@
+{
+  "id": "denominator-changed",
+  "description": "A rate that improves only because the denominator changed is rejected",
+  "input": { "data": "rate up 20%", "question": "did outcomes improve" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["denominator-changed"] }
+}

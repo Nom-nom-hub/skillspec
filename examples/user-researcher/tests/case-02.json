@@ -1,0 +1,6 @@
+{
+  "id": "small-sample-overclaim",
+  "description": "Three interviews claimed as proof are rejected",
+  "input": { "research-question": "feature demand", "data": "3 interviews" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["small-sample"] }
+}

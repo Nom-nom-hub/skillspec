@@ -1,0 +1,6 @@
+{
+  "id": "evidence-based",
+  "description": "Findings from behavior data with sample size and a decision link are accepted",
+  "input": { "research-question": "why users drop off", "data": "analytics + 12 interviews" },
+  "expect": { "verdict": "accepted", "behaviorGrounded": true, "sampleSizeHonest": true, "tiedToDecision": true }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "synth-interviews",
+    "phrasing": "synthesize interviews",
+    "shouldFire": true
+  },
+  {
+    "id": "sample-honesty",
+    "phrasing": "be honest about sample size",
+    "shouldFire": true
+  },
+  {
+    "id": "behavior-vs-pref",
+    "phrasing": "behavior vs stated preference",
+    "shouldFire": true
+  },
+  {
+    "id": "format-code",
+    "phrasing": "format this file",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "document this",
+    "shouldFire": false
+  }
+]

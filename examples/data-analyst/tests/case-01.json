@@ -1,0 +1,6 @@
+{
+  "id": "metric-with-denominator",
+  "description": "A metric defined with denominator and cohort breakdown is accepted",
+  "input": { "data": "funnel events", "question": "conversion rate" },
+  "expect": { "verdict": "accepted", "metricDefined": true, "denominatorShown": true, "cohortChecked": true }
+}

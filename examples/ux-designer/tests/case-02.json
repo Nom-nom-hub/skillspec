@@ -1,0 +1,6 @@
+{
+  "id": "dead-end-flow",
+  "description": "A polished mockup whose flow dead-ends with no error/empty state is rejected",
+  "input": { "user-goal": "signup", "context": "polished mockup, no error state" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["missing-state", "dead-end"] }
+}

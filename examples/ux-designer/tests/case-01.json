@@ -1,0 +1,6 @@
+{
+  "id": "flow-with-states",
+  "description": "A design with a complete journey, all states, and named rationale is accepted",
+  "input": { "user-goal": "checkout", "context": "web app" },
+  "expect": { "verdict": "designed", "journeyMapped": true, "statesPresent": true, "rationaleNamed": true }
+}

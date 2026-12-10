@@ -1,0 +1,27 @@
+[
+  {
+    "id": "flow-with-states-ui",
+    "phrasing": "map the user journey",
+    "shouldFire": true
+  },
+  {
+    "id": "polished-deadend",
+    "phrasing": "polished mockup no error state",
+    "shouldFire": false
+  },
+  {
+    "id": "no-rationale",
+    "phrasing": "design with no rationale",
+    "shouldFire": false
+  },
+  {
+    "id": "states-check",
+    "phrasing": "handle empty and loading states",
+    "shouldFire": true
+  },
+  {
+    "id": "heuristic",
+    "phrasing": "apply usability heuristics",
+    "shouldFire": true
+  }
+]

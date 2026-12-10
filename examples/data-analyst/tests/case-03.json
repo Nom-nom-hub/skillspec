@@ -1,0 +1,6 @@
+{
+  "id": "aggregate-hides-cohort",
+  "description": "An aggregate hiding a cohort reversal is rejected",
+  "input": { "data": "overall up, every cohort down", "question": "trend" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["cohort-reversal"] }
+}

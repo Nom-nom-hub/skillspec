@@ -1,0 +1,27 @@
+[
+  {
+    "id": "break-down",
+    "phrasing": "break work down",
+    "shouldFire": true
+  },
+  {
+    "id": "ranges",
+    "phrasing": "use ranges not points",
+    "shouldFire": true
+  },
+  {
+    "id": "name-unknowns",
+    "phrasing": "name unknowns",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

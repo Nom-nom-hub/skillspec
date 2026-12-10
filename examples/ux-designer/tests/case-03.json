@@ -1,0 +1,6 @@
+{
+  "id": "no-rationale",
+  "description": "A design with no named rationale is rejected",
+  "input": { "user-goal": "dashboard", "context": "wireframe only" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["missing-rationale"] }
+}
