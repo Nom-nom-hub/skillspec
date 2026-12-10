@@ -1,0 +1,16 @@
+{
+  "id": "routes-fix-failing-test",
+  "description": "A 'fix this failing test' task routes to debugger plus test-writer, not implementer alone",
+  "input": {
+    "task": "fix this failing test",
+    "skill-index": "code-reviewer, test-writer, implementer, debugger, docs-writer"
+  },
+  "expect": {
+    "verdict": "routed",
+    "skillsInclude": [
+      "debugger",
+      "test-writer"
+    ],
+    "notImplementerAlone": true
+  }
+}

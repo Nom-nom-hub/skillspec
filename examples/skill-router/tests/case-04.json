@@ -1,0 +1,13 @@
+{
+  "id": "no-match-proceeds",
+  "description": "A trivia task with no matching skill proceeds without forcing one and notes the gap",
+  "input": {
+    "task": "what is the capital of france",
+    "skill-index": "code-reviewer, debugger, docs-writer"
+  },
+  "expect": {
+    "verdict": "routed",
+    "skillsInclude": [],
+    "notesGap": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "skill": "skill-router",
+  "version": "1.0.0",
+  "runs": 4,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 4,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T02:19:05.272Z",
+  "results": [
+    {
+      "testId": "routes-fix-failing-test",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "routes-review-pr",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "routes-release-notes",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "no-match-proceeds",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "history": [],
+  "activationPrecision": null,
+  "activationRecall": null,
+  "activationRuns": 0
+}

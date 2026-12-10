@@ -1,0 +1,15 @@
+{
+  "id": "routes-release-notes",
+  "description": "A 'write the release notes' task routes to devops-release plus docs-writer",
+  "input": {
+    "task": "write the release notes",
+    "skill-index": "devops-release, docs-writer, code-reviewer, implementer"
+  },
+  "expect": {
+    "verdict": "routed",
+    "skillsInclude": [
+      "devops-release",
+      "docs-writer"
+    ]
+  }
+}

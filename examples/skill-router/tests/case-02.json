@@ -1,0 +1,15 @@
+{
+  "id": "routes-review-pr",
+  "description": "A 'review my PR' task routes to code-reviewer plus security-reviewer",
+  "input": {
+    "task": "review my PR",
+    "skill-index": "code-reviewer, security-reviewer, implementer, debugger"
+  },
+  "expect": {
+    "verdict": "routed",
+    "skillsInclude": [
+      "code-reviewer",
+      "security-reviewer"
+    ]
+  }
+}

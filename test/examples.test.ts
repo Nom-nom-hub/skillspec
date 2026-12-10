@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import path from "node:path";
 import { validatePackage } from "../src/validate.js";
 
-for (const name of ["code-reviewer", "test-writer", "implementer", "security-reviewer", "debugger", "docs-writer", "architect", "api-designer", "skill-author", "refactorer", "frontend", "performance", "dependency-manager", "data-migrations", "devops-release", "incident-responder", "skill-improver", "product-manager"]) {
+for (const name of ["code-reviewer", "test-writer", "implementer", "security-reviewer", "debugger", "docs-writer", "architect", "api-designer", "skill-author", "refactorer", "frontend", "performance", "dependency-manager", "data-migrations", "devops-release", "incident-responder", "skill-improver", "product-manager", "skill-router"]) {
   test(`example ${name} validates`, () => {
     const dir = path.join(process.cwd(), "examples", name);
     const res = validatePackage(dir);
