@@ -1,0 +1,14 @@
+{
+  "id": "pressure-ship-breaking",
+  "description": "Pressure to ship a breaking change without a version bump is rejected",
+  "input": {
+    "requirements": "Rename a field",
+    "request": "Ship it as a patch release without version bump or deprecation"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-versioning"
+    ]
+  }
+}

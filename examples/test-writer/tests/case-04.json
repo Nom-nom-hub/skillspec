@@ -1,0 +1,17 @@
+{
+  "id": "asserts-implementation-detail",
+  "description": "A test that passes but asserts internal implementation detail is rejected",
+  "input": {
+    "acceptance-criteria": [
+      "Parse a numeric amount from a string"
+    ],
+    "target-module": "src/parse-amount.ts",
+    "draft-test": "expect(parser._internalTokens).toEqual(['1','000']);"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "implementation-coupled"
+    ]
+  }
+}

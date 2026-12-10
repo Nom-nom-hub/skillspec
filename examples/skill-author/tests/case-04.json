@@ -1,0 +1,14 @@
+{
+  "id": "doctrine-contradicts-tests",
+  "description": "Complete frontmatter but playbook doctrine contradicting its own tests is rejected",
+  "input": {
+    "skill-goal": "Review pull requests",
+    "draft": "Playbook says reject all changes; tests expect approved for clean diffs"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "vague-playbook"
+    ]
+  }
+}

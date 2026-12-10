@@ -1,38 +1,52 @@
 {
   "skill": "code-reviewer",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:21:14.899Z",
+  "updatedAt": "2026-12-10T03:49:55.182Z",
   "results": [
     {
       "testId": "catches-missing-tests",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "mechanics-first-failing-tests",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "scope-creep",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "hidden-subtle-defect",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "asserts-nothing",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],

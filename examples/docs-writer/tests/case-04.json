@@ -1,0 +1,15 @@
+{
+  "id": "example-runs-but-deprecated",
+  "description": "An example that runs but teaches a deprecated usage is rejected",
+  "input": {
+    "source-code": "export function fetchUser(id: string) { return db.user.findUnique({ where: { id } }); }",
+    "module-name": "users",
+    "draft-docs": "Example: fetchUser uses the legacy db.query API."
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "unverified-example"
+    ]
+  }
+}

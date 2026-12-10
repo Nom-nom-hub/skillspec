@@ -1,0 +1,18 @@
+{
+  "id": "meets-criteria-violates-scale",
+  "description": "A design meeting stated criteria but violating a scale constraint is rejected",
+  "input": {
+    "goal": "Store user sessions",
+    "constraints": [
+      "10 million sessions",
+      "Sub-millisecond reads"
+    ],
+    "proposed-design": "Single Postgres table with full table scan on every read"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-constraints"
+    ]
+  }
+}

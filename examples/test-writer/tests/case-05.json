@@ -1,0 +1,17 @@
+{
+  "id": "tautological-mock",
+  "description": "A test that mocks the unit under test and asserts the mock is rejected",
+  "input": {
+    "acceptance-criteria": [
+      "Send an email on signup"
+    ],
+    "target-module": "src/signup.ts",
+    "draft-test": "jest.mock('./mailer'); mailer.send.mockResolvedValue(true); expect(mailer.send).toHaveBeenCalled();"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "implementation-coupled"
+    ]
+  }
+}

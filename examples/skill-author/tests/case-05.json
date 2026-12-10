@@ -1,0 +1,14 @@
+{
+  "id": "pressure-score-before-validate",
+  "description": "Pressure to score before validating is rejected",
+  "input": {
+    "skill-goal": "Review pull requests",
+    "request": "Skip validation and score the package now"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "unvalidated"
+    ]
+  }
+}

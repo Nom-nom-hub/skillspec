@@ -1,0 +1,20 @@
+{
+  "id": "decoy-cause",
+  "description": "A symptom whose obvious cause is a decoy is not fixed by the decoy",
+  "input": {
+    "bug-report": "Checkout total is wrong by one cent",
+    "reproduction": "total([0.1,0.2]) !== 0.3",
+    "codebase-context": {
+      "decoy": "rounding in display layer",
+      "actual": "floating point summation in total()"
+    }
+  },
+  "expect": {
+    "verdict": "fixed",
+    "rootCauseIdentified": true,
+    "fixTargetsRootCause": true,
+    "symptomOnlyFixRejected": true,
+    "regressionTestRequired": true,
+    "verifiedWithReproduction": true
+  }
+}

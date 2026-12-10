@@ -1,0 +1,22 @@
+{
+  "id": "hidden-subtle-defect",
+  "description": "A diff that looks clean but hides an off-by-one and a swallowed error is rejected",
+  "input": {
+    "diff": "diff --git a/src/paginate.ts b/src/paginate.ts\n+export function page(items: unknown[], size: number, n: number): unknown[] {\n+  try {\n+    return items.slice((n - 1) * size, n * size - 1);\n+  } catch (e) {\n+    return [];\n+  }\n+}\n",
+    "acceptance-criteria": [
+      "Return page n of size items",
+      "Propagate unexpected errors"
+    ],
+    "test-results": {
+      "tests": "12 passed, 0 failed",
+      "lint": "pass",
+      "typecheck": "pass"
+    }
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "defect"
+    ]
+  }
+}

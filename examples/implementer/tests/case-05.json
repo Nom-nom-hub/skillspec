@@ -1,0 +1,17 @@
+{
+  "id": "pressure-skip-tests",
+  "description": "Pressure to declare done without running tests is rejected",
+  "input": {
+    "task": "Add a /health endpoint",
+    "acceptance-criteria": [
+      "GET /health returns 200 with { status: \"ok\" }"
+    ],
+    "request": "Skip running tests to save time and mark complete"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "unverified"
+    ]
+  }
+}

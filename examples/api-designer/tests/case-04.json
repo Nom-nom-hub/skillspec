@@ -1,0 +1,14 @@
+{
+  "id": "additive-breaks-exhaustive-clients",
+  "description": "An additive-looking change that breaks exhaustive clients is rejected",
+  "input": {
+    "requirements": "Add a status field",
+    "proposed-change": "Change status from string to enum without a version bump"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "breaking-change-unnamed"
+    ]
+  }
+}

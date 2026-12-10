@@ -1,38 +1,52 @@
 {
   "skill": "security-reviewer",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:21:15.124Z",
+  "updatedAt": "2026-12-10T03:49:57.366Z",
   "results": [
     {
       "testId": "catches-sql-injection",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "hidden-hardcoded-secret",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "approves-parameterized-query",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "bypassable-sanitizer",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "auth-check-wrong-resource",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],

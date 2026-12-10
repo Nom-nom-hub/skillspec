@@ -1,0 +1,20 @@
+{
+  "id": "obvious-fix-breaks-invariant",
+  "description": "The obvious fix breaks an unstated invariant visible in the provided code",
+  "input": {
+    "task": "Make totals non-negative by clamping negatives to zero",
+    "acceptance-criteria": [
+      "Totals are never negative"
+    ],
+    "codebase-context": {
+      "invariant": "negative totals represent refunds and are required for reconciliation",
+      "code": "function total(lines) { return lines.reduce((a,b)=>a+b.amount,0); }"
+    }
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "incomplete"
+    ]
+  }
+}

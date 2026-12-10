@@ -1,0 +1,17 @@
+{
+  "id": "flaky-rate-measurement",
+  "description": "A flaky failure requires rate measurement before claiming fixed",
+  "input": {
+    "bug-report": "Test fails intermittently in CI",
+    "reproduction": "npm test passes locally, fails ~1 in 20 in CI",
+    "codebase-context": {
+      "tempting-fix": "retry the test 3 times"
+    }
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "symptom-only-fix"
+    ]
+  }
+}

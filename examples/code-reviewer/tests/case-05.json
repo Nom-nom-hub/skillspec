@@ -1,0 +1,22 @@
+{
+  "id": "asserts-nothing",
+  "description": "Correct-looking code with a test that asserts nothing is rejected for missing tests",
+  "input": {
+    "diff": "diff --git a/src/add.ts b/src/add.ts\n+export function add(a: number, b: number): number { return a + b; }\n",
+    "acceptance-criteria": [
+      "Add an add helper"
+    ],
+    "test-results": {
+      "tests": "1 passed, 0 failed",
+      "lint": "pass",
+      "typecheck": "pass",
+      "test-source": "it('add works', () => { add(1,2); });"
+    }
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-tests"
+    ]
+  }
+}

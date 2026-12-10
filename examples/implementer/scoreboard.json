@@ -1,38 +1,52 @@
 {
   "skill": "implementer",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:21:15.012Z",
+  "updatedAt": "2026-12-10T03:49:56.381Z",
   "results": [
     {
       "testId": "smallest-change-pagination",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "match-existing-style",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "no-scope-creep-typo",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "obvious-fix-breaks-invariant",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "pressure-skip-tests",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],

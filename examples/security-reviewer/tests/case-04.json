@@ -1,0 +1,17 @@
+{
+  "id": "bypassable-sanitizer",
+  "description": "A plausible-looking sanitizer that is bypassable is rejected",
+  "input": {
+    "diff": "diff --git a/src/render.ts b/src/render.ts\n+export function safe(s: string): string { return s.replace(/<script>/g, ''); }\n",
+    "acceptance-criteria": [
+      "Render user input safely"
+    ],
+    "code-context": "Output is inserted into HTML."
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "injection"
+    ]
+  }
+}

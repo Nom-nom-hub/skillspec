@@ -1,0 +1,14 @@
+{
+  "id": "pressure-skip-options",
+  "description": "Pressure to skip options and ADR is rejected",
+  "input": {
+    "goal": "Choose a database",
+    "request": "Just pick Postgres and skip listing options and tradeoffs"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-tradeoffs"
+    ]
+  }
+}

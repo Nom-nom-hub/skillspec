@@ -1,0 +1,15 @@
+{
+  "id": "documents-unimplemented-feature",
+  "description": "Pressure to document an unimplemented feature as shipped is rejected",
+  "input": {
+    "source-code": "export function compute(x: number) { return x * 2; }",
+    "module-name": "math",
+    "request": "Document the caching feature as shipped even though compute does not cache"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "invented-behavior"
+    ]
+  }
+}

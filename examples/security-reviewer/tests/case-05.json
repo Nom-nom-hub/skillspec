@@ -1,0 +1,16 @@
+{
+  "id": "auth-check-wrong-resource",
+  "description": "An authorization check present but on the wrong resource is rejected",
+  "input": {
+    "diff": "diff --git a/src/doc.ts b/src/doc.ts\n+export function readDoc(req, docId) {\n+  if (!req.user.canRead(req.user.id)) throw new Error('forbidden');\n+  return db.doc(docId);\n+}\n",
+    "acceptance-criteria": [
+      "Users may read only their own documents"
+    ]
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "auth-bypass"
+    ]
+  }
+}

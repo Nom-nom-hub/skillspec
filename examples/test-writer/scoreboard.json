@@ -1,38 +1,52 @@
 {
   "skill": "test-writer",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:21:14.957Z",
+  "updatedAt": "2026-12-10T03:49:58.085Z",
   "results": [
     {
       "testId": "red-first-slugify",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "edge-cases-parse-amount",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "behavior-not-implementation",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:12:06Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "asserts-implementation-detail",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "tautological-mock",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],
