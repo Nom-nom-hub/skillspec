@@ -1,0 +1,18 @@
+{
+  "id": "missing-failure-modes",
+  "description": "A design with no named failure modes is rejected",
+  "input": {
+    "goal": "Add file uploads",
+    "constraints": [
+      "Files up to 10 MB",
+      "Store in S3"
+    ],
+    "proposed-design": "Accept upload, stream to S3, return URL"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-failure-modes"
+    ]
+  }
+}

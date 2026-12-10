@@ -1,0 +1,14 @@
+{
+  "id": "missing-error-contract",
+  "description": "An API with no error responses is rejected",
+  "input": {
+    "requirements": "Create an order",
+    "proposed-contract": "POST /orders returns 201 with the order; no other responses defined"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-error-contract"
+    ]
+  }
+}

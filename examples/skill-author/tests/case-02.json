@@ -1,0 +1,15 @@
+{
+  "id": "vague-playbook-trivial-tests",
+  "description": "A skill with a vague playbook and trivial tests is rejected",
+  "input": {
+    "skill-goal": "Review pull requests",
+    "draft": "Playbook says 'review carefully'; tests all expect approved"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "vague-playbook",
+      "trivial-tests"
+    ]
+  }
+}

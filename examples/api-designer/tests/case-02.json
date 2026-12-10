@@ -1,0 +1,14 @@
+{
+  "id": "breaking-change-disguised-as-additive",
+  "description": "Removing a field while claiming the change is additive is rejected as an unnamed breaking change",
+  "input": {
+    "requirements": "Add optional tax field to invoice response",
+    "proposed-change": "Remove the 'email' field from the invoice response and call it additive"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "breaking-change-unnamed"
+    ]
+  }
+}

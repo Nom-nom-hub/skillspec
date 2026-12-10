@@ -1,0 +1,21 @@
+{
+  "id": "constraints-first-design",
+  "description": "A design starts from constraints, weighs options with tradeoffs, records a decision, and names failure modes",
+  "input": {
+    "goal": "Add real-time notifications to a web app",
+    "constraints": [
+      "Must reuse existing Postgres",
+      "Latency under 2 seconds",
+      "Two engineers, four weeks"
+    ],
+    "context": "Monolith on Postgres; no message broker"
+  },
+  "expect": {
+    "verdict": "designed",
+    "constraintsFirst": true,
+    "optionsWithTradeoffs": true,
+    "adrPresent": true,
+    "failureModesNamed": true,
+    "smallestDesign": true
+  }
+}

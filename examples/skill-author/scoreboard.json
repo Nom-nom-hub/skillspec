@@ -1,0 +1,39 @@
+{
+  "skill": "skill-author",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T02:03:08.644Z",
+  "results": [
+    {
+      "testId": "complete-skill-to-standard",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "vague-playbook-trivial-tests",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "missing-frontmatter",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "history": []
+}

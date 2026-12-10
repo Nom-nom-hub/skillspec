@@ -1,0 +1,15 @@
+{
+  "id": "complete-skill-to-standard",
+  "description": "A complete skill with full frontmatter, doctrine playbook, discriminating tests, and clean validation is accepted",
+  "input": {
+    "skill-goal": "Review pull requests for security issues",
+    "draft": "Frontmatter complete; playbook has doctrine and failure modes; 3 tests include a trap case; validate passes"
+  },
+  "expect": {
+    "verdict": "accepted",
+    "frontmatterComplete": true,
+    "playbookHasDoctrine": true,
+    "testsDiscriminating": true,
+    "validated": true
+  }
+}

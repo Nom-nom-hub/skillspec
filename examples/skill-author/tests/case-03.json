@@ -1,0 +1,14 @@
+{
+  "id": "missing-frontmatter",
+  "description": "A skill missing required frontmatter fields is rejected",
+  "input": {
+    "skill-goal": "Review pull requests",
+    "draft": "Playbook complete; tests discriminating; frontmatter missing triggers, inputs, outputs"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "incomplete-frontmatter"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "contract-first-api",
+  "description": "A resource API defines resources, errors, versioning, and a deprecation path",
+  "input": {
+    "requirements": "CRUD for invoices with line items",
+    "existing-contracts": "Users API v1 at /api/v1/users"
+  },
+  "expect": {
+    "verdict": "designed",
+    "resourcesDefined": true,
+    "errorContract": true,
+    "versioning": true,
+    "deprecationPath": true
+  }
+}

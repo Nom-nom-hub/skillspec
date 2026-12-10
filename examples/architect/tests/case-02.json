@@ -1,0 +1,19 @@
+{
+  "id": "rejects-over-engineered-design",
+  "description": "An over-engineered design (Kubernetes plus microservices) is rejected for a simple CRUD app",
+  "input": {
+    "goal": "Add a contacts list",
+    "constraints": [
+      "Single tenant",
+      "Hundreds of users",
+      "One engineer"
+    ],
+    "proposed-design": "Split into 6 microservices on Kubernetes with a service mesh and event sourcing"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "over-engineered"
+    ]
+  }
+}
