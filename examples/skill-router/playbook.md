@@ -20,7 +20,7 @@ test -> review. If no skill matches, proceed normally and note the gap.
 | --- | --- |
 | ... | ... |
 
-## Routing table (19 roster skills)
+## Routing table (36 roster skills)
 
 | Task signals | Skill |
 | --- | --- |
@@ -43,6 +43,23 @@ test -> review. If no skill matches, proceed normally and note the gap.
 | incident, outage response | incident-responder |
 | improve a skill from its scoreboard | skill-improver |
 | scope a vague product ask | product-manager |
+| design UX from user journey | ux-designer |
+| user research, interview synthesis | user-researcher |
+| analyze metrics with denominators | data-analyst |
+| estimate work, sizing | estimator |
+| independent verification against spec | qa-verifier |
+| understand legacy code before change | code-archaeologist |
+| resolve merge conflicts by intent | merge-resolver |
+| hunt flaky tests to root cause | flaky-hunter |
+| audit against WCAG | accessibility-auditor |
+| internationalize, externalize strings | i18n |
+| legal compliance, privacy, licensing | legal-compliance |
+| handle support tickets | support-agent |
+| run growth experiments | growth-marketer |
+| optimize cost with measurement | cost-optimizer |
+| engineer prompts with evals | prompt-engineer |
+| curate context within budget | context-manager |
+| explain and mentor | explainer-mentor |
 
 ## Procedure
 
