@@ -33,7 +33,9 @@ modes, and three discriminating golden tests before it is scored.
    rejected.
 5. Run `skillspec validate` and fix every error before scoring. A skill
    that does not validate is not a skill.
-6. Score only after validation passes. Record results honestly.
+6. Score only after validation passes. Freeze the `expect` blocks before scoring; record an
+   explicit `failureCode` for every failed case; patch genuine gaps only. Record results
+   honestly.
 
 ## Output contract
 
