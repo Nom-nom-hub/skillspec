@@ -1,0 +1,27 @@
+[
+  {
+    "id": "route-task",
+    "phrasing": "route this task to a skill",
+    "shouldFire": true
+  },
+  {
+    "id": "which-skill",
+    "phrasing": "which skill should i use",
+    "shouldFire": true
+  },
+  {
+    "id": "dispatch",
+    "phrasing": "dispatch this task",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write documentation",
+    "shouldFire": false
+  }
+]

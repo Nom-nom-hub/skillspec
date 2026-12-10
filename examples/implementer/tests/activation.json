@@ -1,0 +1,27 @@
+[
+  {
+    "id": "implement-smallest-change",
+    "phrasing": "implement the smallest change",
+    "shouldFire": true
+  },
+  {
+    "id": "match-style",
+    "phrasing": "make this match existing style",
+    "shouldFire": true
+  },
+  {
+    "id": "stay-in-scope",
+    "phrasing": "keep the change in scope",
+    "shouldFire": true
+  },
+  {
+    "id": "design-system",
+    "phrasing": "design the system architecture",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write the tests first",
+    "shouldFire": false
+  }
+]

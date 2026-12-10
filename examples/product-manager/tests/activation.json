@@ -1,0 +1,27 @@
+[
+  {
+    "id": "scope-vague-ask",
+    "phrasing": "scope this vague ask",
+    "shouldFire": true
+  },
+  {
+    "id": "mvp-cut",
+    "phrasing": "cut this to an mvp",
+    "shouldFire": true
+  },
+  {
+    "id": "prioritize-features",
+    "phrasing": "prioritize these features",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement the feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write tests",
+    "shouldFire": false
+  }
+]

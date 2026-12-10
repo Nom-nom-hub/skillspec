@@ -1,0 +1,27 @@
+[
+  {
+    "id": "upgrade-deps",
+    "phrasing": "upgrade dependencies",
+    "shouldFire": true
+  },
+  {
+    "id": "triage-cve",
+    "phrasing": "triage this cve",
+    "shouldFire": true
+  },
+  {
+    "id": "changelog-review",
+    "phrasing": "read the changelog",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "design-api",
+    "phrasing": "design the api",
+    "shouldFire": false
+  }
+]

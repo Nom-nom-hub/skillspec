@@ -1,0 +1,27 @@
+[
+  {
+    "id": "security-review-diff",
+    "phrasing": "security review this diff",
+    "shouldFire": true
+  },
+  {
+    "id": "check-injection",
+    "phrasing": "check for sql injection",
+    "shouldFire": true
+  },
+  {
+    "id": "find-secrets",
+    "phrasing": "find hardcoded secrets",
+    "shouldFire": true
+  },
+  {
+    "id": "format-code",
+    "phrasing": "format this file",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "document this module",
+    "shouldFire": false
+  }
+]

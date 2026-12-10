@@ -11,7 +11,7 @@
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:06:20.462Z",
+  "updatedAt": "2026-12-10T02:21:15.504Z",
   "results": [
     {
       "testId": "accessible-component-with-states",
@@ -35,5 +35,8 @@
       "at": "2026-12-10T12:00:00Z"
     }
   ],
-  "history": []
+  "history": [],
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
 }

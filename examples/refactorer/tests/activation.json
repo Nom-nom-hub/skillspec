@@ -1,0 +1,27 @@
+[
+  {
+    "id": "refactor",
+    "phrasing": "refactor this code",
+    "shouldFire": true
+  },
+  {
+    "id": "preserve-behavior",
+    "phrasing": "refactor without changing behavior",
+    "shouldFire": true
+  },
+  {
+    "id": "rename-extract",
+    "phrasing": "extract a method",
+    "shouldFire": true
+  },
+  {
+    "id": "add-feature",
+    "phrasing": "add a new feature",
+    "shouldFire": false
+  },
+  {
+    "id": "fix-bug",
+    "phrasing": "fix this bug",
+    "shouldFire": false
+  }
+]

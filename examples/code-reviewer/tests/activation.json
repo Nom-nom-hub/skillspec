@@ -1,0 +1,27 @@
+[
+  {
+    "id": "review-my-pr",
+    "phrasing": "review my PR for defects",
+    "shouldFire": true
+  },
+  {
+    "id": "check-missing-tests",
+    "phrasing": "does this diff have tests",
+    "shouldFire": true
+  },
+  {
+    "id": "scope-creep-check",
+    "phrasing": "did this change stay in scope",
+    "shouldFire": true
+  },
+  {
+    "id": "write-new-feature",
+    "phrasing": "implement a new login screen",
+    "shouldFire": false
+  },
+  {
+    "id": "fix-bug",
+    "phrasing": "debug this crash",
+    "shouldFire": false
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "author-skill",
+    "phrasing": "author a new skill",
+    "shouldFire": true
+  },
+  {
+    "id": "complete-frontmatter",
+    "phrasing": "complete the frontmatter",
+    "shouldFire": true
+  },
+  {
+    "id": "validate-skill",
+    "phrasing": "validate this skill package",
+    "shouldFire": true
+  },
+  {
+    "id": "run-tests",
+    "phrasing": "run the test suite",
+    "shouldFire": false
+  },
+  {
+    "id": "deploy",
+    "phrasing": "deploy to production",
+    "shouldFire": false
+  }
+]

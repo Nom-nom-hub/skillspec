@@ -1,0 +1,27 @@
+[
+  {
+    "id": "document-module",
+    "phrasing": "document this module",
+    "shouldFire": true
+  },
+  {
+    "id": "runnable-quickstart",
+    "phrasing": "write a runnable quickstart",
+    "shouldFire": true
+  },
+  {
+    "id": "api-reference",
+    "phrasing": "generate api reference",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement the feature",
+    "shouldFire": false
+  },
+  {
+    "id": "fix-bug",
+    "phrasing": "debug this crash",
+    "shouldFire": false
+  }
+]

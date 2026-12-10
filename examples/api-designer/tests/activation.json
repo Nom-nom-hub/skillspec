@@ -1,0 +1,27 @@
+[
+  {
+    "id": "design-api",
+    "phrasing": "design the api contract",
+    "shouldFire": true
+  },
+  {
+    "id": "versioning-plan",
+    "phrasing": "plan api versioning",
+    "shouldFire": true
+  },
+  {
+    "id": "error-contract",
+    "phrasing": "define error responses",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-endpoint",
+    "phrasing": "implement the endpoint",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write tests first",
+    "shouldFire": false
+  }
+]

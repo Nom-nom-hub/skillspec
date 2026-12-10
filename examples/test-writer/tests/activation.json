@@ -1,0 +1,27 @@
+[
+  {
+    "id": "write-tests-first",
+    "phrasing": "write tests before implementation",
+    "shouldFire": true
+  },
+  {
+    "id": "edge-cases",
+    "phrasing": "add edge case coverage",
+    "shouldFire": true
+  },
+  {
+    "id": "tdd-red",
+    "phrasing": "start with a failing test",
+    "shouldFire": true
+  },
+  {
+    "id": "review-diff",
+    "phrasing": "review this diff",
+    "shouldFire": false
+  },
+  {
+    "id": "refactor-code",
+    "phrasing": "refactor this function",
+    "shouldFire": false
+  }
+]

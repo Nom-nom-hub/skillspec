@@ -1,0 +1,27 @@
+[
+  {
+    "id": "design-system",
+    "phrasing": "design the system architecture",
+    "shouldFire": true
+  },
+  {
+    "id": "constraints-first",
+    "phrasing": "list constraints first",
+    "shouldFire": true
+  },
+  {
+    "id": "adr",
+    "phrasing": "write an architecture decision record",
+    "shouldFire": true
+  },
+  {
+    "id": "write-code",
+    "phrasing": "write the code now",
+    "shouldFire": false
+  },
+  {
+    "id": "fix-bug",
+    "phrasing": "debug this crash",
+    "shouldFire": false
+  }
+]

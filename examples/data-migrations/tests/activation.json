@@ -1,0 +1,27 @@
+[
+  {
+    "id": "schema-change",
+    "phrasing": "plan a schema change",
+    "shouldFire": true
+  },
+  {
+    "id": "migration",
+    "phrasing": "write a migration",
+    "shouldFire": true
+  },
+  {
+    "id": "backfill",
+    "phrasing": "backfill the new column",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write tests",
+    "shouldFire": false
+  }
+]

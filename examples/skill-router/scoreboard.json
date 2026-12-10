@@ -11,7 +11,7 @@
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:19:05.272Z",
+  "updatedAt": "2026-12-10T02:21:15.897Z",
   "results": [
     {
       "testId": "routes-fix-failing-test",
@@ -43,7 +43,7 @@
     }
   ],
   "history": [],
-  "activationPrecision": null,
-  "activationRecall": null,
-  "activationRuns": 0
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
 }

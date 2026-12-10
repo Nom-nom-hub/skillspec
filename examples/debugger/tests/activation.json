@@ -1,0 +1,27 @@
+[
+  {
+    "id": "fix-failing-test",
+    "phrasing": "fix this failing test",
+    "shouldFire": true
+  },
+  {
+    "id": "reproduce-bug",
+    "phrasing": "reproduce this bug",
+    "shouldFire": true
+  },
+  {
+    "id": "isolate-root-cause",
+    "phrasing": "isolate the root cause",
+    "shouldFire": true
+  },
+  {
+    "id": "add-feature",
+    "phrasing": "add a new feature",
+    "shouldFire": false
+  },
+  {
+    "id": "review-pr",
+    "phrasing": "review my PR",
+    "shouldFire": false
+  }
+]

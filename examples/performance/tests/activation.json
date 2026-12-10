@@ -1,0 +1,27 @@
+[
+  {
+    "id": "optimize",
+    "phrasing": "optimize this slow path",
+    "shouldFire": true
+  },
+  {
+    "id": "profile",
+    "phrasing": "profile the bottleneck",
+    "shouldFire": true
+  },
+  {
+    "id": "benchmark",
+    "phrasing": "show before after numbers",
+    "shouldFire": true
+  },
+  {
+    "id": "refactor",
+    "phrasing": "refactor this code",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "document this module",
+    "shouldFire": false
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "build-ui",
+    "phrasing": "build this ui component",
+    "shouldFire": true
+  },
+  {
+    "id": "accessibility",
+    "phrasing": "add accessibility labels",
+    "shouldFire": true
+  },
+  {
+    "id": "responsive-states",
+    "phrasing": "handle loading empty error states",
+    "shouldFire": true
+  },
+  {
+    "id": "optimize-query",
+    "phrasing": "optimize this database query",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write unit tests",
+    "shouldFire": false
+  }
+]

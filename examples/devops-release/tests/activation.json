@@ -1,0 +1,27 @@
+[
+  {
+    "id": "release",
+    "phrasing": "plan a release",
+    "shouldFire": true
+  },
+  {
+    "id": "deploy",
+    "phrasing": "deploy with rollback",
+    "shouldFire": true
+  },
+  {
+    "id": "changelog",
+    "phrasing": "write changelog and semver",
+    "shouldFire": true
+  },
+  {
+    "id": "fix-bug",
+    "phrasing": "fix this bug",
+    "shouldFire": false
+  },
+  {
+    "id": "design-system",
+    "phrasing": "design the system",
+    "shouldFire": false
+  }
+]

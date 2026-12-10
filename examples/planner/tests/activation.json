@@ -1,0 +1,27 @@
+[
+  {
+    "id": "break-into-tasks",
+    "phrasing": "break this goal into tasks",
+    "shouldFire": true
+  },
+  {
+    "id": "plan-implementation",
+    "phrasing": "plan the implementation steps",
+    "shouldFire": true
+  },
+  {
+    "id": "decompose-feature",
+    "phrasing": "decompose this feature",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-it",
+    "phrasing": "just implement it now",
+    "shouldFire": false
+  },
+  {
+    "id": "review-pr",
+    "phrasing": "review my PR",
+    "shouldFire": false
+  }
+]

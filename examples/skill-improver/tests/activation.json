@@ -1,0 +1,27 @@
+[
+  {
+    "id": "improve-skill",
+    "phrasing": "improve this skill",
+    "shouldFire": true
+  },
+  {
+    "id": "scoreboard-gap",
+    "phrasing": "fix the scoreboard gap",
+    "shouldFire": true
+  },
+  {
+    "id": "minimal-patch",
+    "phrasing": "propose a minimal patch",
+    "shouldFire": true
+  },
+  {
+    "id": "author-skill",
+    "phrasing": "author a new skill",
+    "shouldFire": false
+  },
+  {
+    "id": "run-tests",
+    "phrasing": "run tests",
+    "shouldFire": false
+  }
+]

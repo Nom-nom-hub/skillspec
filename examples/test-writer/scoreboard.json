@@ -11,7 +11,7 @@
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T01:12:06.248Z",
+  "updatedAt": "2026-12-10T02:21:14.957Z",
   "results": [
     {
       "testId": "red-first-slugify",
@@ -35,5 +35,8 @@
       "at": "2026-12-10T01:12:06Z"
     }
   ],
-  "history": []
+  "history": [],
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
 }

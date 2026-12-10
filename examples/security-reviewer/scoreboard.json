@@ -11,7 +11,7 @@
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T01:41:28.471Z",
+  "updatedAt": "2026-12-10T02:21:15.124Z",
   "results": [
     {
       "testId": "catches-sql-injection",
@@ -35,5 +35,8 @@
       "at": "2026-12-10T12:00:00Z"
     }
   ],
-  "history": []
+  "history": [],
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
 }

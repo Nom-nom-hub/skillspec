@@ -11,7 +11,7 @@
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T01:51:30.411Z",
+  "updatedAt": "2026-12-10T02:21:15.065Z",
   "results": [
     {
       "testId": "vague-goal-concrete-criteria",
@@ -35,5 +35,8 @@
       "at": "2026-12-10T01:51:30Z"
     }
   ],
-  "history": []
+  "history": [],
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
 }

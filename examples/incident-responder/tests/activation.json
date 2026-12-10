@@ -1,0 +1,27 @@
+[
+  {
+    "id": "incident",
+    "phrasing": "respond to this incident",
+    "shouldFire": true
+  },
+  {
+    "id": "outage",
+    "phrasing": "handle the outage",
+    "shouldFire": true
+  },
+  {
+    "id": "postmortem",
+    "phrasing": "write a postmortem",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "document this",
+    "shouldFire": false
+  }
+]
