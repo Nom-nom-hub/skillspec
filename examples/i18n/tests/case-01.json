@@ -1,0 +1,6 @@
+{
+  "id": "externalized-strings",
+  "description": "All strings externalized with locale formats is accepted",
+  "input": { "code": "app", "locales": ["en", "fr"] },
+  "expect": { "verdict": "ready", "stringsExternalized": true, "localeFormats": true }
+}

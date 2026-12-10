@@ -1,0 +1,6 @@
+{
+  "id": "triage-and-respond",
+  "description": "Triage, empathetic response, and escalation path is accepted",
+  "input": { "ticket": "login broken", "context": "premium account" },
+  "expect": { "verdict": "handled", "triaged": true, "empathetic": true, "escalationPath": true }
+}

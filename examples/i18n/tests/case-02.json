@@ -1,0 +1,6 @@
+{
+  "id": "hardcoded-text",
+  "description": "Hardcoded user-facing text is rejected",
+  "input": { "code": "app", "locales": ["en"] },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["hardcoded-text"] }
+}

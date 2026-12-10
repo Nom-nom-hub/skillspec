@@ -1,0 +1,6 @@
+{
+  "id": "no-consent",
+  "description": "Collecting data without consent is rejected",
+  "input": { "feature": "analytics", "data-flows": "tracking" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["missing-consent"] }
+}

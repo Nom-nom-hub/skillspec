@@ -1,0 +1,6 @@
+{
+  "id": "no-keyboard",
+  "description": "No keyboard navigation path is rejected",
+  "input": { "ui": "modal dialog", "standard": "AA" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["no-keyboard"] }
+}

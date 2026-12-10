@@ -1,0 +1,42 @@
+{
+  "skill": "support-agent",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T02:28:18.555Z",
+  "results": [
+    {
+      "testId": "triage-and-respond",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "over-promise",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "no-escalation",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "history": [],
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
+}

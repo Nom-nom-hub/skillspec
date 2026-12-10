@@ -1,0 +1,6 @@
+{
+  "id": "privacy-by-design",
+  "description": "Data handling, consent, and retention documented is accepted",
+  "input": { "feature": "signup", "data-flows": "email, name" },
+  "expect": { "verdict": "compliant", "consentDocumented": true, "retentionDefined": true }
+}

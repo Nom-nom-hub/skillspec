@@ -1,0 +1,6 @@
+{
+  "id": "no-escalation",
+  "description": "Ignoring escalation criteria is rejected",
+  "input": { "ticket": "security breach", "context": "enterprise" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["no-escalation"] }
+}

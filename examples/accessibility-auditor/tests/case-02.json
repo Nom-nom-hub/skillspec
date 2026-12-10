@@ -1,0 +1,6 @@
+{
+  "id": "color-only",
+  "description": "Relying on color alone is rejected",
+  "input": { "ui": "status badges", "standard": "AA" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["color-only"] }
+}

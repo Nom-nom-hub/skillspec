@@ -1,0 +1,27 @@
+[
+  {
+    "id": "externalize",
+    "phrasing": "externalize strings",
+    "shouldFire": true
+  },
+  {
+    "id": "locale-formats",
+    "phrasing": "locale-aware formats",
+    "shouldFire": true
+  },
+  {
+    "id": "pluralization",
+    "phrasing": "pluralization rules",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write tests",
+    "shouldFire": false
+  }
+]

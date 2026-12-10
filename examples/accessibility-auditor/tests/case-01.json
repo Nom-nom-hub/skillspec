@@ -1,0 +1,6 @@
+{
+  "id": "wcag-audit",
+  "description": "A full audit covering keyboard, contrast, and semantics is accepted",
+  "input": { "ui": "checkout form", "standard": "AA" },
+  "expect": { "verdict": "audited", "keyboardChecked": true, "contrastChecked": true, "semanticsChecked": true }
+}

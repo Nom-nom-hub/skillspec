@@ -1,0 +1,6 @@
+{
+  "id": "no-pluralization",
+  "description": "Ignoring plural rules is rejected",
+  "input": { "code": "cart", "locales": ["en", "ru"] },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["no-pluralization"] }
+}

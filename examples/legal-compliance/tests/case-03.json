@@ -1,0 +1,6 @@
+{
+  "id": "unlicensed-dep",
+  "description": "An unlicensed dependency is rejected",
+  "input": { "feature": "export", "data-flows": "files" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["license-violation"] }
+}

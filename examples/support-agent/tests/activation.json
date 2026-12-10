@@ -1,0 +1,27 @@
+[
+  {
+    "id": "triage",
+    "phrasing": "triage support ticket",
+    "shouldFire": true
+  },
+  {
+    "id": "empathetic-response",
+    "phrasing": "empathetic response",
+    "shouldFire": true
+  },
+  {
+    "id": "escalate",
+    "phrasing": "escalate appropriately",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

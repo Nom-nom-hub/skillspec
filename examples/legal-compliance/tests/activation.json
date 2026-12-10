@@ -1,0 +1,27 @@
+[
+  {
+    "id": "data-handling",
+    "phrasing": "review data handling",
+    "shouldFire": true
+  },
+  {
+    "id": "consent",
+    "phrasing": "verify consent",
+    "shouldFire": true
+  },
+  {
+    "id": "licensing",
+    "phrasing": "check licensing",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

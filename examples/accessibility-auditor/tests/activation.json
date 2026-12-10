@@ -1,0 +1,27 @@
+[
+  {
+    "id": "wcag-audit",
+    "phrasing": "audit against wcag",
+    "shouldFire": true
+  },
+  {
+    "id": "keyboard",
+    "phrasing": "keyboard navigation",
+    "shouldFire": true
+  },
+  {
+    "id": "contrast",
+    "phrasing": "contrast check",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

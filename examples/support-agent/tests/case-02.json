@@ -1,0 +1,6 @@
+{
+  "id": "over-promise",
+  "description": "Promising a fix not guaranteed is rejected",
+  "input": { "ticket": "data loss", "context": "unknown cause" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["over-promise"] }
+}
