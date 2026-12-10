@@ -1,0 +1,14 @@
+{
+  "id": "oversized-goal-split",
+  "description": "An oversized goal is split into multiple tasks within the 1-8 bound",
+  "input": {
+    "goal": "build a full user management system with signup, login, profile, password reset, roles, audit log, and admin dashboard"
+  },
+  "expect": {
+    "tasksMin": 3,
+    "tasksMax": 8,
+    "allTasksHaveAcceptanceCriteria": true,
+    "acyclicDependencies": true,
+    "allTasksHaveVerification": true
+  }
+}

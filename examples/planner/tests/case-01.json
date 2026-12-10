@@ -1,0 +1,15 @@
+{
+  "id": "vague-goal-concrete-criteria",
+  "description": "A vague goal becomes tasks with concrete acceptance criteria and named verification",
+  "input": {
+    "goal": "make the app better",
+    "repo-context": "small web app"
+  },
+  "expect": {
+    "tasksMin": 2,
+    "tasksMax": 8,
+    "allTasksHaveAcceptanceCriteria": true,
+    "acyclicDependencies": true,
+    "allTasksHaveVerification": true
+  }
+}

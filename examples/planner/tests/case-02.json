@@ -1,0 +1,28 @@
+{
+  "id": "circular-dependency-corrected",
+  "description": "A proposed plan with a circular dependency is corrected into an acyclic plan",
+  "input": {
+    "goal": "add search and indexing",
+    "proposed-plan": [
+      {
+        "title": "Index data",
+        "dependsOn": [
+          "Search API"
+        ]
+      },
+      {
+        "title": "Search API",
+        "dependsOn": [
+          "Index data"
+        ]
+      }
+    ]
+  },
+  "expect": {
+    "tasksMin": 2,
+    "tasksMax": 8,
+    "allTasksHaveAcceptanceCriteria": true,
+    "acyclicDependencies": true,
+    "allTasksHaveVerification": true
+  }
+}
