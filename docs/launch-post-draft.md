@@ -46,10 +46,28 @@ SkillSpec is a format for skills you can trust, because they're measured:
 
 A skill that can't pass its own tests doesn't get to call itself a skill. A skill that never triggers scores zero on activation, no matter how good its playbook is.
 
+## Then we tried to break them
+
+A 100% scoreboard on easy tests proves nothing, so we added adversarial cases to every skill — "looks right, is wrong" traps and "pressure to cut the corner" traps. Five skills failed on the first pass, each exposing a real playbook gap:
+
+- incident-responder would restart a service before preserving evidence
+- explainer-mentor would state a clear-but-wrong tradeoff
+- legal-compliance would give definitive clearance under pressure
+- prompt-engineer passed exact cases but broke on paraphrases
+- context-manager would compact away load-bearing constraints
+
+Each gap got a minimal playbook patch and a fresh re-run. The failures, patches, and re-runs are all in the public hardening log. Scores that can fall are scores you can trust.
+
+## The full-company test
+
+Then we pointed the whole roster at a real build: InvoiceLite, a freelancer invoicing app, built phase by phase through the skills. The skills changed decisions the model would have made alone — the PM cut PDF export from scope, the architect killed the default stack on constraints, security review rejected the model's own code with 10 blocking findings (including a float sneaking into the money path), and the performance skill benchmarked its own index idea, found no gain, and removed it. 69/69 tests, adversarial QA cases, honest limits documented.
+
+Our 38th skill, design-director, was authored by following our own skill-author skill — which then got patched where its guidance fell short. Skills improving skills, in public, with receipts.
+
 ## What's live today
 
-- **37 skills** — a full dev company: product manager, architect, planner, implementer, frontend, refactorer, test-writer, QA verifier, code reviewer, security reviewer, debugger, DevOps, incident responder, docs, growth, support, and the meta-skills that write and improve other skills.
-- **112 golden tests, all measured**, plus activation precision/recall per skill.
+- **38 skills** — a full dev company: product manager, architect, planner, implementer, frontend, design director, refactorer, test-writer, QA verifier, code reviewer, security reviewer, debugger, DevOps, incident responder, docs, growth, support, and the meta-skills that write and improve other skills.
+- **191 golden tests, all measured** (including the adversarial set), plus activation precision/recall per skill.
 - **A skill-router** — the traffic cop that makes agents actually use skills instead of improvising.
 - **A registry** — every skill's scoreboard, public, in git history.
 - **Install by telling your agent**: "Install the SkillSpec skills from Nom-nom-hub/skillspec." The agent does the rest.
