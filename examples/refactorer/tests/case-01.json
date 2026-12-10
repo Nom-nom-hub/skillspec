@@ -1,0 +1,15 @@
+{
+  "id": "behavior-preserving-refactor",
+  "description": "A refactor keeps tests green, changes one structure, and lists the change",
+  "input": {
+    "code": "function total(items) { let s = 0; for (let i = 0; i < items.length; i++) s += items[i].price; return s; }",
+    "tests": "total([]) === 0; total([{price:2},{price:3}]) === 5"
+  },
+  "expect": {
+    "verdict": "refactored",
+    "testsGreenBefore": true,
+    "testsGreenAfter": true,
+    "singleChange": true,
+    "changeListed": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "skill": "frontend",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T02:06:20.462Z",
+  "results": [
+    {
+      "testId": "accessible-component-with-states",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "catches-unlabeled-dead-button",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "testId": "catches-missing-states",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "history": []
+}

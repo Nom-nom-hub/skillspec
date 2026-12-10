@@ -1,0 +1,14 @@
+{
+  "id": "rejects-feature-smuggling",
+  "description": "A refactor that also changes a return value is rejected as feature smuggling",
+  "input": {
+    "code": "function total(items) { return items.reduce((s,x) => s + x.price, 0) + 1; }",
+    "tests": "total([]) === 0"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "feature-smuggling"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "catches-missing-states",
+  "description": "A component missing loading/empty/error states is rejected",
+  "input": {
+    "design": "User list",
+    "component-spec": "Only success state implemented"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-state"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rejects-severity-only-triage",
+  "description": "Triaging CVEs by CVSS score alone is rejected",
+  "input": {
+    "manifest": "axios 0.21",
+    "lockfile": "locked",
+    "cves": "Prioritized the high CVSS CVE over a reachable medium one"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "severity-only-triage"
+    ]
+  }
+}

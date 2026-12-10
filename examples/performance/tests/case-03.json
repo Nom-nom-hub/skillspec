@@ -1,0 +1,14 @@
+{
+  "id": "rejects-no-baseline",
+  "description": "An optimization with no measured baseline is rejected",
+  "input": {
+    "code": "function render(list) { list.forEach(x => draw(x)); }",
+    "metrics": "No measurements taken"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-baseline"
+    ]
+  }
+}

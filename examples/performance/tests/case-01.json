@@ -1,0 +1,15 @@
+{
+  "id": "profiled-single-change-with-numbers",
+  "description": "An optimization is profiled, changed once, and proven with before/after numbers",
+  "input": {
+    "code": "function sum(arr) { let s = 0; for (const x of arr) s += x; return s; }",
+    "metrics": "Baseline 120ms; profile shows loop; target 60ms"
+  },
+  "expect": {
+    "verdict": "optimized",
+    "baselineRecorded": true,
+    "profiled": true,
+    "singleChange": true,
+    "numbersProvided": true
+  }
+}

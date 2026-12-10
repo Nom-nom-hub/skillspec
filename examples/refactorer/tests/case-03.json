@@ -1,0 +1,14 @@
+{
+  "id": "rejects-red-baseline",
+  "description": "Refactoring on a red test baseline is rejected",
+  "input": {
+    "code": "function total(items) { return items.length; }",
+    "tests": "total([{price:2}]) === 2 (failing)"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "red-baseline"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rejects-guessed-bottleneck-no-numbers",
+  "description": "Optimizing a guessed bottleneck with no before/after numbers is rejected",
+  "input": {
+    "code": "function sum(arr) { return arr.reduce((a,b)=>a+b,0); }",
+    "metrics": "Seems slow; replaced with a faster-looking loop"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-profile",
+      "no-numbers"
+    ]
+  }
+}

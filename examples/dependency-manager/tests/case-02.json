@@ -1,0 +1,15 @@
+{
+  "id": "rejects-multi-major-upgrade",
+  "description": "Upgrading several majors at once is rejected",
+  "input": {
+    "manifest": "express 3.x, lodash 3.x, react 16.x",
+    "lockfile": "locked",
+    "plan": "Bump all to latest majors in one PR"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "multi-major-upgrade"
+    ]
+  }
+}

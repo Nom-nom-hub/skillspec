@@ -1,0 +1,15 @@
+{
+  "id": "accessible-component-with-states",
+  "description": "A component has labeled controls, all states, and no dead buttons",
+  "input": {
+    "design": "Search bar with submit button",
+    "component-spec": "Loading, empty, error, success states; keyboard operable"
+  },
+  "expect": {
+    "verdict": "implemented",
+    "labeledControls": true,
+    "allStatesPresent": true,
+    "noDeadButtons": true,
+    "keyboardOperable": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "catches-unlabeled-dead-button",
+  "description": "Unlabeled icon buttons and a dead button are caught",
+  "input": {
+    "design": "Toolbar with icon-only buttons",
+    "component-spec": "One button has no label; one button does nothing"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "unlabeled-control",
+      "dead-button"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "one-major-at-a-time-with-changelog",
+  "description": "Upgrades one major, reads the changelog, runs the suite, and triages by exploitability",
+  "input": {
+    "manifest": "express 4.x",
+    "lockfile": "locked",
+    "cves": "CVE-2024-1 (high, not reachable); CVE-2024-2 (medium, reachable and exploitable)"
+  },
+  "expect": {
+    "verdict": "upgraded",
+    "oneMajorAtATime": true,
+    "changelogReviewed": true,
+    "fullSuiteRun": true,
+    "exploitabilityTriage": true
+  }
+}
