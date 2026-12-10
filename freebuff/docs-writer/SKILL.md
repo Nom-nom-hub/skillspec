@@ -56,4 +56,3 @@ been verified, and an API reference derived from real signatures.
 - `unrunnable-quickstart`: the quickstart does not run as written.
 - `unverified-example`: an example was not verified against the code.
 - `signature-mismatch`: the API reference does not match the code signatures.
-

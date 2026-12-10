@@ -51,4 +51,3 @@ cycle possible. The output is a set of tests plus notes about coverage.
 - `implementation-coupled`: tests depend on internal implementation.
 - `missing-edge-case`: an obvious edge case has no test.
 - `unclear-expectation`: a test has no clear pass condition.
-

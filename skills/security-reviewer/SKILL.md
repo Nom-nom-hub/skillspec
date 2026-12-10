@@ -76,4 +76,3 @@ Never approve a diff that contains a hardcoded secret.
 - `path-traversal`: a file path is built from untrusted input.
 - `dependency-risk`: a dependency introduces known risk.
 - `missing-input-validation`: external input lacks validation.
-

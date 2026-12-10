@@ -60,4 +60,3 @@ symptoms.
 - `no-regression-test`: no regression test was added.
 - `unverified`: the fix was not verified against the reproduction.
 - `over-fix`: the change is larger than the root cause requires.
-

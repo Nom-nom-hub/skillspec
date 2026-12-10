@@ -41,4 +41,3 @@ Each task has:
 - acceptanceCriteria: array with at least one concrete criterion.
 - dependencies: array of task titles or ids this task depends on.
 - verification: string naming how the task is checked.
-

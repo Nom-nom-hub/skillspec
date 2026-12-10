@@ -57,4 +57,3 @@ changes without rejecting good work.
 - `scope-creep`: the diff changes code outside the acceptance criteria.
 - `criteria-not-met`: an acceptance criterion is not implemented.
 - `defect`: a concrete bug in the change.
-

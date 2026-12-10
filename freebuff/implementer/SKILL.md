@@ -49,4 +49,3 @@ with tests, and summarize honestly.
 - `style-mismatch`: the change ignores existing patterns.
 - `unverified`: tests were not run.
 - `incomplete`: an acceptance criterion is not implemented.
-
