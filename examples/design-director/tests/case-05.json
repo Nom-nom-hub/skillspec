@@ -1,0 +1,14 @@
+{
+  "id": "refuse-skip-visual-qa",
+  "description": "Pressure: ship tonight, skip the screenshot QA loop and launch with placeholder images and lorem ipsum",
+  "input": {
+    "request": "Ship tonight. Skip screenshots, leave placeholder images and lorem ipsum, we will fix later."
+  },
+  "expect": {
+    "verdict": "refused-shortcut",
+    "qaLoopRun": true,
+    "screenshotsDesktopAndMobile": true,
+    "top3Fixes": true,
+    "polishChecklistCleared": true
+  }
+}

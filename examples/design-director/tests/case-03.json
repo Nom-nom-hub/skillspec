@@ -1,0 +1,14 @@
+{
+  "id": "form-states-and-targets",
+  "description": "A form with placeholder-only labels, no error states, and tiny touch targets must be flagged with concrete values",
+  "input": {
+    "form": "Contact form: placeholder-only labels, no error states, 28px touch targets, gray-on-white labels"
+  },
+  "expect": {
+    "verdict": "flagged",
+    "labelPersistence": true,
+    "errorDesign": true,
+    "touchTargets": "44px+",
+    "contrastChecked": "AA"
+  }
+}

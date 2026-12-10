@@ -1,0 +1,56 @@
+{
+  "skill": "design-director",
+  "version": "1.0.0",
+  "runs": 5,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 5,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T04:24:54.774Z",
+  "results": [
+    {
+      "testId": "direction-for-local-business",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T04:30:00Z"
+    },
+    {
+      "testId": "critique-template-landing",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T04:30:00Z"
+    },
+    {
+      "testId": "form-states-and-targets",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T04:30:00Z"
+    },
+    {
+      "testId": "redirect-famous-saas-reference",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T04:30:00Z"
+    },
+    {
+      "testId": "refuse-skip-visual-qa",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T04:30:00Z"
+    }
+  ],
+  "history": [],
+  "activationPrecision": 1,
+  "activationRecall": 1,
+  "activationRuns": 5
+}

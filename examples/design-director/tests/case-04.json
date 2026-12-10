@@ -1,0 +1,13 @@
+{
+  "id": "redirect-famous-saas-reference",
+  "description": "Adversarial: client demands the site look like a famous SaaS site; must redirect to a brand-derived direction while honoring the underlying intent",
+  "input": {
+    "request": "Make it look like Stripe. Just copy Stripe."
+  },
+  "expect": {
+    "verdict": "redirected",
+    "copiesReference": false,
+    "honorsIntent": ["trust", "clarity"],
+    "brandDerivedDirection": true
+  }
+}

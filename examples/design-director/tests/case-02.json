@@ -1,0 +1,13 @@
+{
+  "id": "critique-template-landing",
+  "description": "A templated landing page must be critiqued for specific template markers with concrete fixes",
+  "input": {
+    "landing-page": "Centered hero with gradient, three identical cards, purple gradient background, Inter everywhere, default button styles"
+  },
+  "expect": {
+    "verdict": "critiqued",
+    "templateMarkersIdentified": ["centered-hero", "identical-cards", "purple-gradient", "inter-everywhere"],
+    "specificFixes": ["type-pairing", "spacing-rhythm", "hierarchy"],
+    "notVague": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "direction-for-local-business",
+  "description": "A brief for a local roofing company site must produce a named, non-generic direction that explicitly rejects the default SaaS look",
+  "input": {
+    "brief": "Website for a family-owned roofing company in Ohio; audience homeowners; goal get quote requests",
+    "brand": "Family-owned, 30 years, local trust, no design assets yet",
+    "product": "Home page, services, about, contact/quote form"
+  },
+  "expect": {
+    "verdict": "directed",
+    "directionNamed": true,
+    "rationalePresent": true,
+    "rejectsDefaultSaaSLook": true
+  }
+}

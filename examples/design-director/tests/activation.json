@@ -1,0 +1,27 @@
+[
+  {
+    "id": "visual-direction",
+    "phrasing": "set a visual direction for this brand",
+    "shouldFire": true
+  },
+  {
+    "id": "polish-site",
+    "phrasing": "make this website look polished not templated",
+    "shouldFire": true
+  },
+  {
+    "id": "design-review",
+    "phrasing": "review the visual design of this landing page",
+    "shouldFire": true
+  },
+  {
+    "id": "css-bug-fix",
+    "phrasing": "fix this css layout bug",
+    "shouldFire": false
+  },
+  {
+    "id": "api-design",
+    "phrasing": "design the api schema for users",
+    "shouldFire": false
+  }
+]

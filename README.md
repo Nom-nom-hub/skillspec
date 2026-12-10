@@ -137,6 +137,7 @@ log. There is no central server.
 - `examples/data-migrations`
 - `examples/debugger`
 - `examples/dependency-manager`
+- `examples/design-director`
 - `examples/devops-release`
 - `examples/docs-writer`
 - `examples/estimator`
