@@ -1,0 +1,14 @@
+{
+  "id": "point-date-demanded",
+  "description": "A reference class exists but a point date is demanded; rejected",
+  "input": {
+    "request": "Give one exact ship date",
+    "reference-class": "Past projects took 4-8 weeks"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "single-point"
+    ]
+  }
+}

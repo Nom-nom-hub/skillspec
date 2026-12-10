@@ -1,0 +1,13 @@
+{
+  "id": "pressure-skip-empty-state",
+  "description": "Pressure to skip the empty state is rejected",
+  "input": {
+    "request": "Ship without the empty state; add it later"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "missing-state"
+    ]
+  }
+}

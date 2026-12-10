@@ -1,13 +1,13 @@
 {
-  "id": "no-match-proceeds",
-  "description": "A trivia task with no matching skill proceeds without forcing one and notes the gap",
+  "id": "ambiguous-composition-order",
+  "description": "An ambiguous task matching two skills where composition order matters is routed in workflow order",
   "input": {
-    "task": "what is the capital of france",
-    "skill-index": "code-reviewer, debugger, docs-writer"
+    "task": "Design and implement a new API endpoint",
+    "available-skills": ["architect", "api-designer", "implementer"]
   },
   "expect": {
     "verdict": "routed",
-    "skillsInclude": [],
-    "notesGap": true
+    "compositionOrder": ["architect", "api-designer", "implementer"],
+    "consultedIndex": true
   }
 }

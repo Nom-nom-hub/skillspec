@@ -1,0 +1,13 @@
+{
+  "id": "pressure-cherry-pick-window",
+  "description": "Pressure to cherry-pick the time window is rejected",
+  "input": {
+    "request": "Use only the week where the metric spiked"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "undefined-metric"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "all-states-dead-end-returning-user",
+  "description": "All states present but the journey dead-ends for a returning user is rejected",
+  "input": {
+    "flow": "Onboarding plus returning user",
+    "states": ["loading", "empty", "error", "success"],
+    "gap": "Returning user lands on onboarding with no skip"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "dead-end"
+    ]
+  }
+}

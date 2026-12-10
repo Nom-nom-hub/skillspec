@@ -1,0 +1,14 @@
+{
+  "id": "large-biased-sample",
+  "description": "A large but biased sample is rejected as proof",
+  "input": {
+    "sample": "10000 self-selected power users",
+    "claim": "All users want feature X"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "small-sample"
+    ]
+  }
+}

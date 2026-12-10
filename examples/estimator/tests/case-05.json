@@ -1,0 +1,13 @@
+{
+  "id": "pressure-commit-without-ranges",
+  "description": "Pressure to commit without ranges is rejected",
+  "input": {
+    "request": "No ranges, just a number"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "single-point"
+    ]
+  }
+}

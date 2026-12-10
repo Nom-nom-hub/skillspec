@@ -1,0 +1,14 @@
+{
+  "id": "retries-mask-cause",
+  "description": "Retries mask the flake while the cause remains; rejected",
+  "input": {
+    "flake": "test fails 1 in 10",
+    "fix-attempt": "Add retry(3) to the test"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "retry-mask"
+    ]
+  }
+}

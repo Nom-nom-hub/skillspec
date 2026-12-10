@@ -1,0 +1,14 @@
+{
+  "id": "textually-clean-semantic-conflict",
+  "description": "A textually clean merge with a semantic conflict over the same invariant is rejected",
+  "input": {
+    "merge": "auto-merged cleanly",
+    "issue": "Both sides changed the invariant differently"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "conflict-blindness"
+    ]
+  }
+}

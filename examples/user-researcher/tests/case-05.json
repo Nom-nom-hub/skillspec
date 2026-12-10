@@ -1,0 +1,13 @@
+{
+  "id": "pressure-generalize",
+  "description": "Pressure to generalize from a biased sample is rejected",
+  "input": {
+    "request": "Generalize these findings to all users"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "opinion-not-evidence"
+    ]
+  }
+}

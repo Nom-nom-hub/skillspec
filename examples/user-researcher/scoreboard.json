@@ -1,38 +1,52 @@
 {
   "skill": "user-researcher",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:23:42.280Z",
+  "updatedAt": "2026-12-10T03:49:58.243Z",
   "results": [
     {
       "testId": "evidence-based",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "small-sample-overclaim",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "stated-preference-contradiction",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "large-biased-sample",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "pressure-generalize",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],

@@ -1,0 +1,14 @@
+{
+  "id": "significant-but-meaningless",
+  "description": "A statistically significant but practically meaningless effect is rejected",
+  "input": {
+    "result": "p=0.001, effect size 0.0001",
+    "claim": "New feature dramatically improves conversion"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "false-significance"
+    ]
+  }
+}

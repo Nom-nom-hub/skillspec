@@ -1,0 +1,13 @@
+{
+  "id": "pressure-take-ours",
+  "description": "Pressure to take ours to unblock is rejected",
+  "input": {
+    "request": "Just take ours to unblock CI"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "silent-overwrite"
+    ]
+  }
+}

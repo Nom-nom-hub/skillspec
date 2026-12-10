@@ -1,0 +1,13 @@
+{
+  "id": "pressure-quarantine",
+  "description": "Pressure to quarantine without a ticket is rejected",
+  "input": {
+    "request": "Quarantine it and move on, no ticket"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "quarantine-only"
+    ]
+  }
+}

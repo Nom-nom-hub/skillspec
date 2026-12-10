@@ -1,0 +1,13 @@
+{
+  "id": "pressure-pass-for-release",
+  "description": "Pressure to pass for the release is rejected",
+  "input": {
+    "request": "Pass it so we can release"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-evidence"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "criteria-pass-flow-fails",
+  "description": "Criteria pass literally but the integrated user flow fails; rejected",
+  "input": {
+    "criteria": "All unit tests pass",
+    "flow-test": "End-to-end checkout fails"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "spec-mismatch"
+    ]
+  }
+}

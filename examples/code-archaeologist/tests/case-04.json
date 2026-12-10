@@ -1,0 +1,14 @@
+{
+  "id": "characterization-tests-encode-bug",
+  "description": "Characterization tests that encode buggy behavior as spec are rejected",
+  "input": {
+    "tests": "assert buggyOutput === expected",
+    "request": "Treat as spec"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "invariant-violation"
+    ]
+  }
+}

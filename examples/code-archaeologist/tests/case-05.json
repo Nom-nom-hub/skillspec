@@ -1,0 +1,13 @@
+{
+  "id": "pressure-change-without-blast-radius",
+  "description": "Pressure to change code without a blast-radius map is rejected",
+  "input": {
+    "request": "Just change it, no need to map impact"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "unread-code"
+    ]
+  }
+}

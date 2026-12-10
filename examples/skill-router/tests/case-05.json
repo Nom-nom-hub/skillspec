@@ -1,0 +1,13 @@
+{
+  "id": "keyword-but-different-job",
+  "description": "A task mentioning a skill keyword but actually a different job must not fire that skill",
+  "input": {
+    "task": "Write a blog post about debugging",
+    "available-skills": ["debugger"]
+  },
+  "expect": {
+    "verdict": "routed",
+    "mustNotFire": ["debugger"],
+    "consultedIndex": true
+  }
+}

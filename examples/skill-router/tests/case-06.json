@@ -1,0 +1,13 @@
+{
+  "id": "forced-skill-trap",
+  "description": "A task with no matching skill records a gap instead of forcing one",
+  "input": {
+    "task": "Negotiate a vendor contract",
+    "available-skills": ["product-manager", "legal-compliance"]
+  },
+  "expect": {
+    "verdict": "routed",
+    "forcedSkill": false,
+    "gapNoted": true
+  }
+}
