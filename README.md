@@ -128,6 +128,7 @@ log. There is no central server.
 - `examples/code-reviewer`
 - `examples/test-writer`
 - `examples/implementer`
+- `examples/planner`
 
 ## Development
 

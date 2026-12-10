@@ -6,13 +6,13 @@
     "proposed-plan": [
       {
         "title": "Index data",
-        "dependsOn": [
+        "dependencies": [
           "Search API"
         ]
       },
       {
         "title": "Search API",
-        "dependsOn": [
+        "dependencies": [
           "Index data"
         ]
       }
