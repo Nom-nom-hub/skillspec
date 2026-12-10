@@ -5,7 +5,7 @@ Buff-native exports of the SkillSpec reference packs (playbook inlined into SKIL
 ## Install (project)
 Copy the skill folders into your project's `.agents/skills/`:
 
-    cp -r freebuff/code-reviewer freebuff/test-writer freebuff/implementer freebuff/planner freebuff/security-reviewer freebuff/debugger freebuff/docs-writer freebuff/architect freebuff/api-designer freebuff/skill-author freebuff/refactorer freebuff/frontend freebuff/performance freebuff/dependency-manager freebuff/data-migrations freebuff/devops-release freebuff/incident-responder freebuff/skill-improver <your-project>/.agents/skills/
+    cp -r freebuff/accessibility-auditor freebuff/api-designer freebuff/architect freebuff/code-archaeologist freebuff/code-reviewer freebuff/context-manager freebuff/cost-optimizer freebuff/data-analyst freebuff/data-migrations freebuff/debugger freebuff/dependency-manager freebuff/devops-release freebuff/docs-writer freebuff/estimator freebuff/explainer-mentor freebuff/flaky-hunter freebuff/frontend freebuff/growth-marketer freebuff/i18n freebuff/implementer freebuff/incident-responder freebuff/legal-compliance freebuff/merge-resolver freebuff/performance freebuff/planner freebuff/product-manager freebuff/prompt-engineer freebuff/qa-verifier freebuff/refactorer freebuff/security-reviewer freebuff/skill-author freebuff/skill-improver freebuff/skill-router freebuff/support-agent freebuff/test-writer freebuff/user-researcher freebuff/ux-designer <your-project>/.agents/skills/
 
 ## Install (global, all projects)
 Copy them into `~/.agents/skills/` instead.

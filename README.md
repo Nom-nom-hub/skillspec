@@ -125,24 +125,44 @@ log. There is no central server.
 
 ## Reference skills
 
-- `examples/code-reviewer`
-- `examples/test-writer`
-- `examples/implementer`
-- `examples/planner`
-- `examples/security-reviewer`
-- `examples/debugger`
-- `examples/docs-writer`
-- `examples/architect`
+
+- `examples/accessibility-auditor`
 - `examples/api-designer`
-- `examples/skill-author`
-- `examples/refactorer`
-- `examples/frontend`
-- `examples/performance`
-- `examples/dependency-manager`
+- `examples/architect`
+- `examples/code-archaeologist`
+- `examples/code-reviewer`
+- `examples/context-manager`
+- `examples/cost-optimizer`
+- `examples/data-analyst`
 - `examples/data-migrations`
+- `examples/debugger`
+- `examples/dependency-manager`
 - `examples/devops-release`
+- `examples/docs-writer`
+- `examples/estimator`
+- `examples/explainer-mentor`
+- `examples/flaky-hunter`
+- `examples/frontend`
+- `examples/growth-marketer`
+- `examples/i18n`
+- `examples/implementer`
 - `examples/incident-responder`
+- `examples/legal-compliance`
+- `examples/merge-resolver`
+- `examples/performance`
+- `examples/planner`
+- `examples/product-manager`
+- `examples/prompt-engineer`
+- `examples/qa-verifier`
+- `examples/refactorer`
+- `examples/security-reviewer`
+- `examples/skill-author`
 - `examples/skill-improver`
+- `examples/skill-router`
+- `examples/support-agent`
+- `examples/test-writer`
+- `examples/user-researcher`
+- `examples/ux-designer`
 
 ## Development
 
