@@ -132,6 +132,17 @@ log. There is no central server.
 - `examples/security-reviewer`
 - `examples/debugger`
 - `examples/docs-writer`
+- `examples/architect`
+- `examples/api-designer`
+- `examples/skill-author`
+- `examples/refactorer`
+- `examples/frontend`
+- `examples/performance`
+- `examples/dependency-manager`
+- `examples/data-migrations`
+- `examples/devops-release`
+- `examples/incident-responder`
+- `examples/skill-improver`
 
 ## Development
 
