@@ -1,0 +1,39 @@
+{
+  "skill": "code-reviewer",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T01:12:06.170Z",
+  "results": [
+    {
+      "testId": "catches-missing-tests",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    },
+    {
+      "testId": "mechanics-first-failing-tests",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    },
+    {
+      "testId": "scope-creep",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    }
+  ],
+  "history": []
+}

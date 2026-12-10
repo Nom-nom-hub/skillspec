@@ -1,0 +1,39 @@
+{
+  "skill": "implementer",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T01:12:06.334Z",
+  "results": [
+    {
+      "testId": "smallest-change-pagination",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    },
+    {
+      "testId": "match-existing-style",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    },
+    {
+      "testId": "no-scope-creep-typo",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    }
+  ],
+  "history": []
+}

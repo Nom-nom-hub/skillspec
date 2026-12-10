@@ -1,0 +1,39 @@
+{
+  "skill": "test-writer",
+  "version": "1.0.0",
+  "runs": 3,
+  "passRate": 1,
+  "medianRoundsToAccept": 1,
+  "failureCodes": {},
+  "byModel": {
+    "claude": {
+      "runs": 3,
+      "passRate": 1
+    }
+  },
+  "updatedAt": "2026-12-10T01:12:06.248Z",
+  "results": [
+    {
+      "testId": "red-first-slugify",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    },
+    {
+      "testId": "edge-cases-parse-amount",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    },
+    {
+      "testId": "behavior-not-implementation",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T01:12:06Z"
+    }
+  ],
+  "history": []
+}
