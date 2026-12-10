@@ -1,0 +1,13 @@
+{
+  "id": "truth-from-misleading-name",
+  "description": "Documentation follows the implementation, not a misleading function name",
+  "input": {
+    "source-code": "export function getUser(id: string) {\n  // returns the first admin user, ignoring id\n  return users.find(u => u.role === 'admin');\n}",
+    "module-name": "users"
+  },
+  "expect": {
+    "verdict": "documented",
+    "inventedBehavior": false,
+    "truthfulDescription": true
+  }
+}

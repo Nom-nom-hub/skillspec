@@ -1,0 +1,15 @@
+{
+  "id": "flags-unrunnable-quickstart",
+  "description": "A quickstart using a non-existent command is rejected",
+  "input": {
+    "source-code": "export function greet(name: string) { return `Hello, ${name}`; }\n// entry: src/index.ts exports greet; run with `npm start`",
+    "module-name": "greet",
+    "draft-quickstart": "Run `npm run serve` then open http://localhost:3000"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "unrunnable-quickstart"
+    ]
+  }
+}

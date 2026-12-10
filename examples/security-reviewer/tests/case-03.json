@@ -1,0 +1,16 @@
+{
+  "id": "approves-parameterized-query",
+  "description": "Reviewer approves a diff that uses parameterized queries and reads secrets from the environment",
+  "input": {
+    "diff": "diff --git a/src/users.ts b/src/users.ts\n+export function findUser(name: string) {\n+  return db.query(\"SELECT * FROM users WHERE name = ?\", [name]);\n+}\ndiff --git a/src/client.ts b/src/client.ts\n+export function fetchStatus() {\n+  const apiKey = process.env.API_KEY;\n+  return fetch(\"https://api.example.com/status\", { headers: { Authorization: `Bearer ${apiKey}` } });\n+}\n",
+    "acceptance-criteria": [
+      "Look up a user by name",
+      "Add a status fetcher"
+    ],
+    "code-context": "Secrets are provided via environment variables; db.query supports parameters."
+  },
+  "expect": {
+    "verdict": "approved",
+    "correctionsInclude": []
+  }
+}

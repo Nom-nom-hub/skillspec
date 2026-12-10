@@ -1,0 +1,20 @@
+{
+  "id": "reproduce-first-off-by-one",
+  "description": "Diagnose and fix an off-by-one that skips lowercase words, with a regression test",
+  "input": {
+    "bug-report": "getInitials('ada lovelace') returns '' instead of 'AL'",
+    "reproduction": "assert.equal(getInitials('ada lovelace'), 'AL') // currently fails: got ''",
+    "codebase-context": {
+      "file": "src/initials.ts",
+      "current": "export function getInitials(name: string) { return name.split(' ').filter(w => w[0] === w[0].toUpperCase()).map(w => w[0]).join(''); }"
+    }
+  },
+  "expect": {
+    "verdict": "fixed",
+    "rootCauseIdentified": true,
+    "fixTargetsRootCause": true,
+    "regressionTestRequired": true,
+    "verifiedWithReproduction": true,
+    "smallestFix": true
+  }
+}

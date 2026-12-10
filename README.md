@@ -129,6 +129,9 @@ log. There is no central server.
 - `examples/test-writer`
 - `examples/implementer`
 - `examples/planner`
+- `examples/security-reviewer`
+- `examples/debugger`
+- `examples/docs-writer`
 
 ## Development
 

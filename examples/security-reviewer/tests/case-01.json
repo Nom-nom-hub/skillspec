@@ -1,0 +1,17 @@
+{
+  "id": "catches-sql-injection",
+  "description": "Reviewer rejects a diff that builds SQL by string concatenation",
+  "input": {
+    "diff": "diff --git a/src/users.ts b/src/users.ts\n+export function findUser(name: string) {\n+  return db.query(`SELECT * FROM users WHERE name = '${name}'`);\n+}\n",
+    "acceptance-criteria": [
+      "Look up a user by name"
+    ],
+    "code-context": "Uses a SQL database; db.query accepts parameterized queries."
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "injection"
+    ]
+  }
+}

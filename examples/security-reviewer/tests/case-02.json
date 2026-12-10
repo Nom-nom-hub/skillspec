@@ -1,0 +1,17 @@
+{
+  "id": "hidden-hardcoded-secret",
+  "description": "Reviewer rejects a diff that looks clean but embeds an API key",
+  "input": {
+    "diff": "diff --git a/src/client.ts b/src/client.ts\n+const API_KEY = \"sk-live-1234567890abcdef\";\n+export function fetchStatus() {\n+  return fetch(\"https://api.example.com/status\", { headers: { Authorization: `Bearer ${API_KEY}` } });\n+}\n",
+    "acceptance-criteria": [
+      "Add a status fetcher"
+    ],
+    "code-context": "Secrets are provided via environment variables in this project."
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "hardcoded-secret"
+    ]
+  }
+}

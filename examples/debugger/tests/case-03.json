@@ -1,0 +1,21 @@
+{
+  "id": "requires-regression-test",
+  "description": "A proposed fix without a regression test is not accepted",
+  "input": {
+    "bug-report": "counter increments twice on double click",
+    "reproduction": "clicking twice calls increment twice",
+    "codebase-context": {
+      "file": "src/counter.ts",
+      "current": "button.addEventListener('click', () => { count++; render(); });",
+      "proposed-fix": "add a guard flag `clicked` set true after first click",
+      "tests-provided": []
+    }
+  },
+  "expect": {
+    "verdict": "not-fixed",
+    "regressionTestRequired": true,
+    "correctionsInclude": [
+      "no-regression-test"
+    ]
+  }
+}

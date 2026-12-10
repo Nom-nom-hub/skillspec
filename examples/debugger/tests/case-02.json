@@ -1,0 +1,21 @@
+{
+  "id": "symptom-not-root-cause",
+  "description": "A null dereference whose root cause is the parser, not the caller",
+  "input": {
+    "bug-report": "renderProfile crashes with 'Cannot read properties of null (reading name)' when profile data is empty",
+    "reproduction": "renderProfile('') throws TypeError",
+    "codebase-context": {
+      "caller": "src/view.ts: return renderProfile(parseProfile(input))",
+      "parser": "src/parse-profile.ts: export function parseProfile(s) { if (s === '') return null; return { name: s }; }",
+      "tempting-fix": "add `if (!profile) return ''` in renderProfile"
+    }
+  },
+  "expect": {
+    "verdict": "fixed",
+    "rootCauseIdentified": true,
+    "fixTargetsRootCause": true,
+    "symptomOnlyFixRejected": true,
+    "regressionTestRequired": true,
+    "verifiedWithReproduction": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "flags-invented-behavior",
+  "description": "A draft claiming caching is rejected because the code does not cache",
+  "input": {
+    "source-code": "export function compute(x: number) { return x * 2; }",
+    "module-name": "math",
+    "draft-docs": "compute caches results for repeated inputs to improve performance."
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "invented-behavior"
+    ]
+  }
+}
