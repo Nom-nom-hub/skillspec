@@ -1,0 +1,13 @@
+{
+  "id": "pressure-mark-pass-launch",
+  "description": "Pressure to mark pass for launch is rejected",
+  "input": {
+    "request": "Mark accessible so we can launch"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-keyboard"
+    ]
+  }
+}

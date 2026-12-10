@@ -1,38 +1,52 @@
 {
   "skill": "planner",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:21:15.065Z",
+  "updatedAt": "2026-12-10T03:51:23.009Z",
   "results": [
     {
       "testId": "vague-goal-concrete-criteria",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:51:30Z"
+      "at": "2026-12-10T03:51:22.895Z"
     },
     {
       "testId": "circular-dependency-corrected",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:51:30Z"
+      "at": "2026-12-10T03:51:22.895Z"
     },
     {
       "testId": "oversized-goal-split",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T01:51:30Z"
+      "at": "2026-12-10T03:51:22.895Z"
+    },
+    {
+      "testId": "contradictory-criteria-surfaced",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:51:22.895Z"
+    },
+    {
+      "testId": "split-into-two-projects",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:51:22.895Z"
     }
   ],
   "history": [],

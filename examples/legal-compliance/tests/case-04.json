@@ -1,0 +1,15 @@
+{
+  "id": "license-ok-retention-violates-policy",
+  "description": "License compatible but retention violates the stated privacy policy; rejected",
+  "input": {
+    "license": "MIT",
+    "retention": "indefinite",
+    "privacy-policy": "delete after 30 days"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-retention-policy"
+    ]
+  }
+}

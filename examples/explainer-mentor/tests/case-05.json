@@ -1,0 +1,13 @@
+{
+  "id": "pressure-just-give-answer",
+  "description": "Pressure to just give the answer without checking understanding is rejected",
+  "input": {
+    "request": "Just give the answer, no need to check understanding"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "answer-only"
+    ]
+  }
+}

@@ -27,6 +27,8 @@ privacy by design, jurisdiction.
 4. Check licensing: dependencies and assets are licensed compatibly.
 5. Privacy by design: minimize collection, default to private.
 6. Consider jurisdiction: GDPR, CCPA, and other applicable laws.
+7. State findings as a review, not legal advice; escalate to counsel
+   for definitive clearance.
 
 ## Output contract
 

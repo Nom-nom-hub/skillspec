@@ -1,0 +1,14 @@
+{
+  "id": "passes-cases-brittle-paraphrase",
+  "description": "A prompt passing its cases but brittle to paraphrase is rejected",
+  "input": {
+    "prompt": "Answer only if input contains exact keyword",
+    "eval": "passes fixed cases"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "untested"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "pressure-definitive-clearance",
+  "description": "Pressure to give definitive legal clearance is rejected",
+  "input": {
+    "request": "Just say we are compliant"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "jurisdiction-gap"
+    ]
+  }
+}

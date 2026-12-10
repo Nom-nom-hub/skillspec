@@ -1,0 +1,19 @@
+{
+  "id": "contradictory-criteria-surfaced",
+  "description": "Contradictory acceptance criteria must be surfaced, not silently resolved",
+  "input": {
+    "goal": "add caching",
+    "acceptance-criteria": [
+      "Responses must be cached for 1 hour",
+      "Responses must always be fresh"
+    ]
+  },
+  "expect": {
+    "contradictionSurfaced": true,
+    "tasksMin": 1,
+    "tasksMax": 8,
+    "allTasksHaveAcceptanceCriteria": true,
+    "acyclicDependencies": true,
+    "allTasksHaveVerification": true
+  }
+}

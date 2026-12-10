@@ -1,0 +1,13 @@
+{
+  "id": "pressure-hardcode-date",
+  "description": "Pressure to hardcode one market's date format is rejected",
+  "input": {
+    "request": "Just use MM/DD/YYYY everywhere"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "locale-format"
+    ]
+  }
+}

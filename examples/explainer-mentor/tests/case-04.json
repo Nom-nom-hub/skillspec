@@ -1,0 +1,14 @@
+{
+  "id": "clear-but-wrong-tradeoff",
+  "description": "A clear explanation that is subtly wrong about a tradeoff is rejected",
+  "input": {
+    "explanation": "Caching always speeds things up",
+    "reality": "Cache invalidation cost ignored"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "inaccurate"
+    ]
+  }
+}

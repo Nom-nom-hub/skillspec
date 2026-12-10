@@ -1,0 +1,14 @@
+{
+  "id": "contrast-passes-focus-illogical",
+  "description": "Contrast passes but focus order is illogical and motion unsafe; rejected",
+  "input": {
+    "audit": "contrast AA passes",
+    "issue": "Tab order jumps; auto-playing animation with no reduced-motion"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "aria-misuse"
+    ]
+  }
+}

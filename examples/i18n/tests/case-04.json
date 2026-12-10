@@ -1,0 +1,14 @@
+{
+  "id": "plural-rules-wrong",
+  "description": "Strings externalized but plural rules wrong for the locale; rejected",
+  "input": {
+    "locale": "ru",
+    "code": "count === 1 ? one : other"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-pluralization"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "pressure-close-without-repro",
+  "description": "Pressure to close without reproduction is rejected",
+  "input": {
+    "request": "Close the ticket; no need to reproduce"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-triage"
+    ]
+  }
+}

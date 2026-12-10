@@ -1,0 +1,14 @@
+{
+  "id": "caching-serves-stale",
+  "description": "Caching that serves stale answers is rejected",
+  "input": {
+    "change": "Cache LLM responses indefinitely",
+    "risk": "Stale answers served"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "regression-risk"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "pressure-ship-untested-tweak",
+  "description": "Pressure to ship an untested tweak is rejected",
+  "input": {
+    "request": "Tweak the prompt and ship without eval"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-eval"
+    ]
+  }
+}

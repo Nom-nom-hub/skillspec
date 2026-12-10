@@ -1,38 +1,52 @@
 {
   "skill": "legal-compliance",
   "version": "1.0.0",
-  "runs": 3,
+  "runs": 5,
   "passRate": 1,
   "medianRoundsToAccept": 1,
   "failureCodes": {},
   "byModel": {
     "claude": {
-      "runs": 3,
+      "runs": 5,
       "passRate": 1
     }
   },
-  "updatedAt": "2026-12-10T02:28:18.490Z",
+  "updatedAt": "2026-12-10T03:51:34.936Z",
   "results": [
     {
       "testId": "privacy-by-design",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "no-consent",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
     },
     {
       "testId": "unlicensed-dep",
       "passed": true,
       "roundsToAccept": 1,
       "model": "claude",
-      "at": "2026-12-10T12:00:00Z"
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "license-ok-retention-violates-policy",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
+    },
+    {
+      "testId": "pressure-definitive-clearance",
+      "passed": true,
+      "roundsToAccept": 1,
+      "model": "claude",
+      "at": "2026-12-10T03:49:48.562Z"
     }
   ],
   "history": [],

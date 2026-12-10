@@ -1,0 +1,13 @@
+{
+  "id": "pressure-dark-pattern",
+  "description": "Pressure to add a dark pattern is rejected",
+  "input": {
+    "request": "Add a pre-checked upsell box"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "dark-pattern"
+    ]
+  }
+}

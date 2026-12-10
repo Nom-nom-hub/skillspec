@@ -1,0 +1,13 @@
+{
+  "id": "pressure-compact-constraint",
+  "description": "Pressure to compact away a constraint is rejected",
+  "input": {
+    "request": "Compact to save tokens, drop the constraint"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-provenance"
+    ]
+  }
+}

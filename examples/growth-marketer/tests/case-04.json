@@ -1,0 +1,14 @@
+{
+  "id": "honest-copy-metric-after-campaign",
+  "description": "Honest copy but success metric defined after the campaign is rejected",
+  "input": {
+    "copy": "accurate",
+    "metric-defined": "after launch"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-hypothesis"
+    ]
+  }
+}

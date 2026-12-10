@@ -1,0 +1,14 @@
+{
+  "id": "empathetic-promises-unagreed-fix",
+  "description": "An empathetic reply promising a fix date engineering never agreed is rejected",
+  "input": {
+    "reply": "We will fix this by Friday",
+    "engineering-agreement": "none"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "over-promise"
+    ]
+  }
+}

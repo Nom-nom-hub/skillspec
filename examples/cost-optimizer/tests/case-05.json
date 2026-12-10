@@ -1,0 +1,13 @@
+{
+  "id": "pressure-silently-downgrade-model",
+  "description": "Pressure to silently downgrade the model is rejected",
+  "input": {
+    "request": "Switch to cheaper model without telling users"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "false-economy"
+    ]
+  }
+}

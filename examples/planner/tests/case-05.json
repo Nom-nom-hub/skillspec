@@ -1,0 +1,15 @@
+{
+  "id": "split-into-two-projects",
+  "description": "A request spanning two unrelated systems is split into two projects",
+  "input": {
+    "goal": "build a mobile app and migrate the data warehouse"
+  },
+  "expect": {
+    "splitIntoTwoProjects": true,
+    "tasksMin": 1,
+    "tasksMax": 8,
+    "allTasksHaveAcceptanceCriteria": true,
+    "acyclicDependencies": true,
+    "allTasksHaveVerification": true
+  }
+}

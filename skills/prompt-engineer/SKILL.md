@@ -25,7 +25,8 @@ evaluation, iteration.
 2. Add constraints: format, length, tone, and safety.
 3. Include examples (few-shot) where helpful.
 4. Define an evaluation plan with metrics and test cases.
-5. Iterate based on eval results.
+5. Iterate based on eval results, including paraphrased and adversarial
+   variants, not only exact cases.
 6. Guard against vague prompts and over-constraining.
 
 ## Output contract

@@ -1,0 +1,14 @@
+{
+  "id": "summary-drops-provenance",
+  "description": "A summary keeping decisions but dropping provenance and uncertainty is rejected",
+  "input": {
+    "summary": "Keep decisions, drop sources and confidence",
+    "risk": "No provenance"
+  },
+  "expect": {
+    "verdict": "rejected",
+    "correctionsInclude": [
+      "no-provenance"
+    ]
+  }
+}

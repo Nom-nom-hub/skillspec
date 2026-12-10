@@ -26,6 +26,8 @@ provenance.
 3. Deduplicate overlapping content.
 4. Fit within the token budget; summarize if needed.
 5. Track provenance: where each piece came from.
+6. Preserve constraints and requirements during compaction; never drop
+   load-bearing context to save tokens.
 6. Guard against stale, duplicate, or irrelevant context.
 
 ## Output contract
