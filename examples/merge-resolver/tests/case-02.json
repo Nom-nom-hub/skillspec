@@ -1,0 +1,6 @@
+{
+  "id": "pick-ours",
+  "description": "Resolving by taking ours and dropping theirs is rejected",
+  "input": { "conflict": "both changed", "both-branches": "A and B" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["dropped-intent"] }
+}

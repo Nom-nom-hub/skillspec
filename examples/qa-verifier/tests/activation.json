@@ -1,0 +1,27 @@
+[
+  {
+    "id": "verify-spec",
+    "phrasing": "verify against the spec",
+    "shouldFire": true
+  },
+  {
+    "id": "adversarial",
+    "phrasing": "adversarial tests",
+    "shouldFire": true
+  },
+  {
+    "id": "boundaries",
+    "phrasing": "enumerate boundaries",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

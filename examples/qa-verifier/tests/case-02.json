@@ -1,0 +1,6 @@
+{
+  "id": "implementation-mirroring",
+  "description": "Tests that mirror the implementation are rejected",
+  "input": { "spec": "checkout flow", "implementation": "checkout code" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["tautological"] }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "spec-based-verification",
+  "description": "Verification against the spec with boundaries is accepted",
+  "input": { "spec": "checkout flow", "implementation": "checkout code" },
+  "expect": { "verdict": "verified", "specBased": true, "boundariesEnumerated": true, "evidencePresent": true }
+}

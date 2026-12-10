@@ -1,0 +1,27 @@
+[
+  {
+    "id": "read-first",
+    "phrasing": "read before changing",
+    "shouldFire": true
+  },
+  {
+    "id": "trace-history",
+    "phrasing": "trace history",
+    "shouldFire": true
+  },
+  {
+    "id": "respect-invariants",
+    "phrasing": "respect invariants",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-tests",
+    "phrasing": "write tests",
+    "shouldFire": false
+  }
+]

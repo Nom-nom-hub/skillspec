@@ -1,0 +1,6 @@
+{
+  "id": "root-cause-fix",
+  "description": "Reproducing and fixing the root cause is accepted",
+  "input": { "flaky-test": "timing test", "history": "fails 1 in 5" },
+  "expect": { "verdict": "fixed", "reproduced": true, "rootCauseFound": true }
+}

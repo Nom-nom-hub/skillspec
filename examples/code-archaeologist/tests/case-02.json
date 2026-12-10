@@ -1,0 +1,6 @@
+{
+  "id": "rewrite-without-reading",
+  "description": "Proposing a rewrite without understanding the code is rejected",
+  "input": { "code": "legacy module", "question": "rewrite it" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["unread-code"] }
+}

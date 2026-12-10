@@ -1,0 +1,6 @@
+{
+  "id": "ignores-invariants",
+  "description": "Ignoring documented invariants is rejected",
+  "input": { "code": "invariant-heavy module", "question": "change behavior" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["invariant-violation"] }
+}

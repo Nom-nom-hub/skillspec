@@ -1,0 +1,6 @@
+{
+  "id": "untested-resolution",
+  "description": "Resolving without running tests is rejected",
+  "input": { "conflict": "rename vs edit", "both-branches": "A and B" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["untested"] }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "resolve-conflict",
+    "phrasing": "resolve merge conflict",
+    "shouldFire": true
+  },
+  {
+    "id": "preserve-intent",
+    "phrasing": "preserve both intents",
+    "shouldFire": true
+  },
+  {
+    "id": "test-after",
+    "phrasing": "test after resolution",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]

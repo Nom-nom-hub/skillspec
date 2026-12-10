@@ -1,0 +1,6 @@
+{
+  "id": "trace-history",
+  "description": "Tracing history and invariants before changing is accepted",
+  "input": { "code": "legacy module", "question": "why does this exist" },
+  "expect": { "verdict": "understood", "historyTraced": true, "invariantsFound": true }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "quarantine-only",
+  "description": "Quarantining without diagnosis is rejected",
+  "input": { "flaky-test": "shared state", "history": "fails randomly" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["quarantine-only"] }
+}

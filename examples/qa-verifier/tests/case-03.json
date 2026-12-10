@@ -1,0 +1,6 @@
+{
+  "id": "no-boundaries",
+  "description": "Verification with no boundary enumeration is rejected",
+  "input": { "spec": "search", "implementation": "search code" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["missing-boundaries"] }
+}

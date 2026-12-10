@@ -1,0 +1,6 @@
+{
+  "id": "intent-preserving",
+  "description": "Resolving while preserving both intents and testing is accepted",
+  "input": { "conflict": "both added lines", "both-branches": "feature A and B" },
+  "expect": { "verdict": "resolved", "bothIntentsPreserved": true, "tested": true }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "retry-mask",
+  "description": "Masking flakiness with retries is rejected",
+  "input": { "flaky-test": "network test", "history": "fails on ci" },
+  "expect": { "verdict": "rejected", "correctionsInclude": ["retry-mask"] }
+}

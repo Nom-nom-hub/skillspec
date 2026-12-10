@@ -1,0 +1,27 @@
+[
+  {
+    "id": "hunt-flaky",
+    "phrasing": "hunt flaky test",
+    "shouldFire": true
+  },
+  {
+    "id": "reproduce",
+    "phrasing": "reproduce the flake",
+    "shouldFire": true
+  },
+  {
+    "id": "root-cause",
+    "phrasing": "find root cause",
+    "shouldFire": true
+  },
+  {
+    "id": "implement-feature",
+    "phrasing": "implement a feature",
+    "shouldFire": false
+  },
+  {
+    "id": "write-docs",
+    "phrasing": "write docs",
+    "shouldFire": false
+  }
+]
