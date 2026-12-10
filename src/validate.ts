@@ -132,7 +132,7 @@ export function validatePackage(dir: string): ValidationResult {
     errors.push("tests/: directory not found");
   } else {
     const files = fs.readdirSync(testsDir)
-      .filter((f) => f.endsWith(".json"))
+      .filter((f) => f.endsWith(".json") && f !== "activation.json")
       .sort();
     if (files.length === 0) errors.push("tests/: no .json test files");
     const seenIds = new Set<string>();
@@ -168,6 +168,41 @@ export function validatePackage(dir: string): ValidationResult {
       else if (Object.keys(obj.expect as object).length === 0) errors.push(`${relPath}: "expect" must be non-empty`);
     }
     testCount = files.length;
+  }
+
+  // activation cases (optional)
+  const activationPath = path.join(dir, "tests", "activation.json");
+  if (fs.existsSync(activationPath)) {
+    let json: unknown;
+    try {
+      json = JSON.parse(fs.readFileSync(activationPath, "utf8"));
+    } catch (e) {
+      errors.push(`tests/activation.json: invalid JSON (${(e as Error).message})`);
+      json = null;
+    }
+    if (json !== null) {
+      if (!Array.isArray(json)) {
+        errors.push("tests/activation.json: must be a JSON array");
+      } else {
+        const seen = new Set<string>();
+        json.forEach((entry, index) => {
+          const prefix = `tests/activation.json[${index}]`;
+          if (typeof entry !== "object" || entry === null || Array.isArray(entry)) {
+            errors.push(`${prefix}: entry must be an object`);
+            return;
+          }
+          const e = entry as Record<string, unknown>;
+          if (!Object.prototype.hasOwnProperty.call(e, "id")) errors.push(`${prefix}: missing "id"`);
+          else if (typeof e.id !== "string" || !KEBAB.test(e.id)) errors.push(`${prefix}: "id" must be kebab-case`);
+          else if (seen.has(e.id)) errors.push(`${prefix}: duplicate id "${e.id}"`);
+          else seen.add(e.id);
+          if (!Object.prototype.hasOwnProperty.call(e, "phrasing")) errors.push(`${prefix}: missing "phrasing"`);
+          else if (!isNonEmptyString(e.phrasing)) errors.push(`${prefix}: "phrasing" must be a non-empty string`);
+          if (!Object.prototype.hasOwnProperty.call(e, "shouldFire")) errors.push(`${prefix}: missing "shouldFire"`);
+          else if (typeof e.shouldFire !== "boolean") errors.push(`${prefix}: "shouldFire" must be a boolean`);
+        });
+      }
+    }
   }
 
   return { valid: errors.length === 0, errors, data: skillData, testCount };

@@ -18,6 +18,9 @@ export interface Scoreboard {
   updatedAt: string;
   results: unknown[];
   history: Scoreboard[];
+  activationPrecision: number | null;
+  activationRecall: number | null;
+  activationRuns: number;
 }
 
 interface GoldenTest { id: string }
@@ -94,7 +97,7 @@ function validateResults(results: unknown, ids: Set<string>): string[] {
   return errors;
 }
 
-function aggregate(results: unknown[], meta: { name: string; version: string }, now: Date): Scoreboard {
+function aggregate(results: unknown[], meta: { name: string; version: string }, now: Date, activation: { precision: number | null; recall: number | null; runs: number } = { precision: null, recall: null, runs: 0 }): Scoreboard {
   const passedEntries = results.filter((r) => (r as { passed: boolean }).passed === true);
   const failedEntries = results.filter((r) => (r as { passed: boolean }).passed !== true);
   const rounds = passedEntries.map((r) => (r as { roundsToAccept: number }).roundsToAccept);
@@ -122,6 +125,9 @@ function aggregate(results: unknown[], meta: { name: string; version: string }, 
     updatedAt: now.toISOString(),
     results: [...results],
     history: [],
+    activationPrecision: activation.precision,
+    activationRecall: activation.recall,
+    activationRuns: activation.runs,
   };
 }
 
@@ -142,6 +148,7 @@ export function scorePackage(
   dir: string,
   resultsOrPath: unknown,
   optionsOrNow?: ScoreOptions | Date | string | number,
+  activationResultsOrPath?: unknown,
 ): Scoreboard {
   // validation first
   const validation = validatePackage(dir);
@@ -174,6 +181,43 @@ export function scorePackage(
   const newResults = results as unknown[];
   const existing = readScoreboard(dir);
 
+  // activation metrics
+  let activationResults: unknown = activationResultsOrPath;
+  if (typeof activationResultsOrPath === "string") {
+    try {
+      activationResults = JSON.parse(fs.readFileSync(activationResultsOrPath, "utf8"));
+    } catch {
+      activationResults = null;
+    }
+  }
+  let activation = { precision: null as number | null, recall: null as number | null, runs: 0 };
+  const activationPath = path.join(dir, "tests", "activation.json");
+  if (fs.existsSync(activationPath) && Array.isArray(activationResults)) {
+    let cases: unknown = null;
+    try { cases = JSON.parse(fs.readFileSync(activationPath, "utf8")); } catch { cases = null; }
+    if (Array.isArray(cases)) {
+      const byId = new Map(cases.map((c: any) => [String(c.id), c]));
+      let tp = 0, fp = 0, fn = 0, runs = 0;
+      for (const r of activationResults as any[]) {
+        const c = byId.get(String(r.caseId ?? r.testId ?? r.id));
+        if (!c) continue;
+        runs++;
+        const shouldFire = Boolean(c.shouldFire);
+        const fired = Boolean(r.fired);
+        if (fired && shouldFire) tp++;
+        else if (fired && !shouldFire) fp++;
+        else if (!fired && shouldFire) fn++;
+      }
+      const precDenom = tp + fp;
+      const recDenom = tp + fn;
+      activation = {
+        precision: precDenom > 0 ? tp / precDenom : null,
+        recall: recDenom > 0 ? tp / recDenom : null,
+        runs,
+      };
+    }
+  }
+
   let history: Scoreboard[] = [];
   let mergedResults = newResults;
 
@@ -190,7 +234,7 @@ export function scorePackage(
     }
   }
 
-  const board = aggregate(mergedResults, meta, now);
+  const board = aggregate(mergedResults, meta, now, activation);
   board.history = history;
   const outPath = path.join(dir, "scoreboard.json");
   fs.writeFileSync(outPath, JSON.stringify(board, null, 2) + "\n", "utf8");

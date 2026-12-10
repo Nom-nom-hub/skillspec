@@ -32,10 +32,11 @@ function fail(message: string): never {
   process.exit(1);
 }
 
-function parseScoreArgs(argv: string[]): { dir: string; results: string } {
+function parseScoreArgs(argv: string[]): { dir: string; results: string; activationResults?: string } {
   if (argv.length < 1) throw new Error("missing <dir>");
   const dir = argv[0];
   let results: string | undefined;
+  let activationResults: string | undefined;
   const rest = argv.slice(1);
   for (let i = 0; i < rest.length; i++) {
     const arg = rest[i];
@@ -43,12 +44,16 @@ function parseScoreArgs(argv: string[]): { dir: string; results: string } {
       results = rest[++i];
     } else if (arg.startsWith("--results=")) {
       results = arg.slice("--results=".length);
+    } else if (arg === "--activation-results") {
+      activationResults = rest[++i];
+    } else if (arg.startsWith("--activation-results=")) {
+      activationResults = arg.slice("--activation-results=".length);
     } else {
       throw new Error(`unknown option: ${arg}`);
     }
   }
   if (!results) throw new Error("missing --results <file>");
-  return { dir, results };
+  return { dir, results, activationResults };
 }
 
 function main(): void {
@@ -82,15 +87,16 @@ function main(): void {
         break;
       }
       case "score": {
-        const { dir, results } = parseScoreArgs(args);
+        const { dir, results, activationResults } = parseScoreArgs(args);
         if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) throw new Error(`directory not found: ${dir}`);
         if (!fs.existsSync(results)) throw new Error(`results file not found: ${results}`);
+        if (activationResults && !fs.existsSync(activationResults)) throw new Error(`activation results file not found: ${activationResults}`);
         const validation = validatePackage(dir);
         if (validation.errors.length > 0) {
           for (const e of validation.errors) process.stderr.write(`${e}\n`);
           process.exit(1);
         }
-        const board = scorePackage(dir, results);
+        const board = scorePackage(dir, results, undefined, activationResults);
         process.stdout.write(`scored ${board.runs} runs, passRate=${board.passRate}, medianRoundsToAccept=${board.medianRoundsToAccept}, scoreboard=${path.resolve(dir, "scoreboard.json")}\n`);
         process.exit(0);
         break;

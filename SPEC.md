@@ -1,6 +1,6 @@
 # SkillSpec — the open standard for agent skills
 
-**Version:** 0.1 (draft, 2026-12-09)
+**Version:** 0.2 (draft, 2026-12-10)
 **Author:** Teck (Andrew Edouard) — Nom-nom-hub
 **Status:** Building. Pact is the reference runtime.
 
@@ -93,6 +93,43 @@ A test passes when the harness run's output matches `expect`
   "updatedAt": "2026-12-09T00:00:00Z"
 }
 ```
+
+### Activation contract
+
+A skill is only useful if the agent actually loads it. The activation
+contract defines how a skill declares when it should fire and how a
+harness measures that.
+
+**(a) Descriptions + triggers are the routing surface.** `description`
+and `triggers` MUST be written as task signals ("use when ...").
+Marketing copy is not a routing signal.
+
+**(b) Trigger tests.** A skill SHOULD ship `tests/activation.json`
+with activation cases:
+
+```json
+[
+  { "id": "fix-failing-test", "phrasing": "fix this failing test", "shouldFire": true },
+  { "id": "trivia", "phrasing": "what is the capital of france", "shouldFire": false }
+]
+```
+
+Schema: array of objects with `id` (kebab-case), `phrasing`
+(non-empty string), `shouldFire` (boolean).
+
+**(c) Activation metrics in the scoreboard.** `scoreboard.json` gains
+optional fields:
+
+- `activationPrecision`: TP/(TP+FP), or null when undefined.
+- `activationRecall`: TP/(TP+FN), or null when undefined.
+- `activationRuns`: number of activation cases scored.
+
+Old scoreboards without these fields remain valid.
+
+**(d) Harness contract (activation).** A conforming harness MUST consult
+the installed skill index (name + description + triggers) before acting
+on a task, MUST load and follow any matching skill, and MUST log which
+skills fired.
 
 ## The CLI
 
