@@ -173,3 +173,13 @@ npm test
 ```
 
 See [SPEC.md](SPEC.md) for the full specification.
+
+## Get the tested packs on Agensi
+
+The SkillSpec packs and Agent Instincts are available as installable skills on Agensi (Claude Code, Cursor, Copilot, and 20+ other agents):
+
+- Storefront: https://www.agensi.io/creators/teck
+- Free: Context Manager, Flaky Hunter
+- Paid: Agent Instincts, Design Director, Skill Author, Code Reviewer, Security Reviewer, Debugger, Test Writer
+
+Every pack is tested: 191 golden tests passing across the roster, scoreboards in git. If it isn't tested, it isn't a skill.
